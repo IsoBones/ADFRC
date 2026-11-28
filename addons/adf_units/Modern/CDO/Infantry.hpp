@@ -10,7 +10,7 @@
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\AMCU_CDO_F.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat	
-		backpack = "adfrc_T5_Backpanel";
+		backpack = "adfrc_T5_Backpanel_Plain";
 		weapons[]={
 			"ADFRC_WP_M4A5_Combo_14_BLK_SpecterKF_WMLx_NOSUP",
 			"ADFRC_WP_G19_FK_Comp",
@@ -98,7 +98,7 @@
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\ADFRC_MD_AMCU_CDO_CQB.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack = "ADFRC_BP_Assault_AMCU_1";
+		backpack = "adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_WP_M4A5_Combo_10_BLK_T2_PEQ",
 			"ADFRC_WP_G19_FK_Comp",
@@ -324,7 +324,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\ADFRC_MD_AMCU_CDO_Grenadier.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_T5_backpanel";
+		backpack="adfrc_T5_Backpanel_Echo";
 		weapons[]={
 			"ADFRC_WP_M4A5_203_BLK_Aimpoint_PEQ",
 			"ADFRC_WP_USP_WL",
@@ -425,7 +425,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		role="MachineGunner";
 		cost=220000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Tacbag_AMCU_1";
+		backpack="adfrc_ada85l_amcu";
 		weapons[]={
 			"ADFRC_Maximi_Mod_PRESET_EXPS3_PEQ15",
 			"ADFRC_WP_G19_FK_Comp",
@@ -507,7 +507,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		role="MachineGunner";
 		cost=220000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Tacbag_AMCU_1";
+		backpack="adfrc_ada85l_amcu";
 		weapons[]={
 			"ADFRC_Minimi_Mod_PRESET_EXPS3_PEQ15",
 			"ADFRC_WP_G19_FK_Comp",
@@ -588,7 +588,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		role="Rifleman";
 		cost=250000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_molle_bag_117G";
+		backpack="adfrc_molle_bag_117g_T5";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_14_SpecterKF_WMLx",
 			"ADFRC_WP_G19_FK_Comp",
@@ -685,7 +685,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		role="Rifleman";
 		cost=250000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack = "adfrc_T5_Backpanel";
+		backpack = "adfrc_T5_Backpanel_Alpha";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_14_T2M_PEQ",
 			"ADFRC_WP_USP_WL",
@@ -781,7 +781,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		role="Rifleman";
 		cost=250000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack = "adfrc_T5_Backpanel";
+		backpack = "adfrc_T5_Backpanel_Water";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_14_SpecterKF_PEQ_Atlas",
 			"ADFRC_WP_G19_FK_SUP",
@@ -871,7 +871,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		attendant=1;
 		camouflage=1.6;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Tacbag_AMCU_1";
+		backpack="adfrc_ada85l_amcu";
 		weapons[]={
 			"ADFRC_M4A5_Combo_556_10_BLK_EXPS3M_WMLx",
 			"ADFRC_WP_USP_WL",
@@ -1076,7 +1076,7 @@ class ADFRC_MD_AMCU_CDO_Light_Tee: ADFRC_MD_AMCU_CDO_Tee_Base{
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\AMCU_CDO_Breacher.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack = "adfrc_T5_Backpanel";
+		backpack = "adfrc_T5_Backpanel_Double";
 		weapons[]={
 			"ADFRC_WP_M4A5_Combo_10_BLK_T2_WMLx_NoSup",
 			"ADFRC_WP_G19_FK_Comp",

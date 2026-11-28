@@ -140,7 +140,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\ADFRC_MD_AMCU_Soldier_Sidearm.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Placeholder_AMCU_1";
+		backpack="adfrc_T2_Backpanel_Double";
 		weapons[]={
 			"ADFRC_Preset_EF88_Camo_Spectr_Squad",
 			"ADFRC_WP_F9_SWS",
@@ -222,7 +222,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		role="Grenadier";
 		cost=200000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Assault_AMCU_1";
+		backpack="adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_Preset_EF88_SL40_Camo_Spectr",
 			"ADFRC_WP_F9_SWS",
@@ -379,7 +379,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 			"ItemWatch",
 			"ItemRadio"
 		};
-		backpack="ADFRC_BP_Assault_AMCU_1";
+		backpack="adfrc_mr3day_amcu";
 		
 	};
 	class ADFRC_MD_AMCU_Soldier_MMG: ADFRC_MD_AMCU_Soldier_Rolled_Base{ // Rolled Sleeves
@@ -403,6 +403,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		nameSound="veh_infantry_MG_s";
 		icon="iconManMG";
 		role="MachineGunner";
+		backpack="ADFRC_CarryAll_AMCU";
 		cost=220000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
 		weapons[]={
@@ -490,7 +491,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		role="MachineGunner";
 		cost=220000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Placeholder_AMCU_1";
+		backpack="adfrc_T2_Backpanel_Double";
 		weapons[]={
 			"adfrc_mag58_elcan",
 			"Throw",
@@ -817,7 +818,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		cost=250000;
 		camouflage=1.4;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Assault_AMCU_1";
+		backpack="adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_Preset_EF88_Camo_Spectr_PEQ15",
 			"ADFRC_WP_F9_SWS",
@@ -923,7 +924,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		role="Marksman";
 		cost=250000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack="ADFRC_BP_Placeholder_AMCU_1";
+		backpack="adfrc_T2_Backpanel_Double";
 		weapons[]={
 			"ADFRC_HK417_Black_DMR",
 			"ADFRC_WP_F9_SWS",
@@ -939,14 +940,14 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 			"Put"
 		};
 		magazines[]={
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
 			"ADFRC_17rnd_9MM_BALL_F9",
 			"ADFRC_17rnd_9MM_BALL_F9",
 			"SmokeShell",
@@ -955,14 +956,14 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 			"ADFRC_F1_GRENADE"
 		};
 		respawnMagazines[]={
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
-			"20Rnd_762x51_Mag",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
+			"ADFRC_20RD_HK417_M",
 			"ADFRC_17rnd_9MM_BALL_F9",
 			"ADFRC_17rnd_9MM_BALL_F9",
 			"SmokeShell",
@@ -1019,7 +1020,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		camouflage=1.5;
 		secondaryAmmoCoef=0.5;
 		threat[]={0.80000001,0.80000001,0.30000001}; // From vanilla values
-		backpack="ADFRC_AssaultPack_AMCU";
+		backpack="adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_Preset_EF88C_Black_Spectr",
 			"launch_O_Titan_short_F",
@@ -1105,7 +1106,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		cost=130000;
 		secondaryAmmoCoef=0.5;
 		threat[]={0.80000001,0.80000001,0.30000001}; // From vanilla values
-		backpack="ADFRC_AssaultPack_AMCU";
+		backpack="adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_Preset_EF88C_Camo_Spectr",
 			"ADFRC_carlgustav_m4_mrco",
@@ -1204,14 +1205,14 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		//backpack="";
 		weapons[]={
 			"ADFRC_Preset_EF88C_Camo_Spectr",
-			"launch_NLAW_F",
+			"adfrc_m72a6_collapsed",
 			"ADFRC_WP_F9_SWS",
 			"Throw",
 			"Put"
 		};
 		respawnWeapons[]={
 			"ADFRC_Preset_EF88C_Camo_Spectr",
-			"launch_NLAW_F",
+			"adfrc_m72a6_collapsed",
 			"ADFRC_WP_F9_SWS",
 			"Throw",
 			"Put"
@@ -1229,7 +1230,6 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 			"ADFRC_17rnd_9MM_BALL_F9",
 			"Chemlight_blue",
 			"ADFRC_F1_GRENADE",
-			"NLAW_F",
 			"SmokeShell"
 		};
 		respawnMagazines[]={
@@ -1709,12 +1709,12 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		author="$STR_ADF_AUTHOR";
 		scope=2;
 		scopeCurator=2;
-		// Vanilla fighter pilot gear as a stopgap (pilot_f model + NATO coveralls), replace with RAAF kit later
+		// Vanilla fighter pilot gear as a stopgap (pilot_f model + AAF coveralls/helmet), replace with RAAF kit later
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\ADFRC_MD_AMCU_Soldier_FighterPilot.jpg";
 		model = "\A3\characters_F\Common\pilot_f.p3d";
-		uniformClass = "U_B_PilotCoveralls";
-		hiddenSelections[] = {"Camo1","Camo2","insignia"};
-		hiddenSelectionsTextures[] = {"\A3\Characters_F\Common\Data\pilot_suit_nato_co.paa","\A3\Characters_F\Common\Data\pilot_helmet_nato_co.paa"};
+		uniformClass = "ADFRC_Uniform_Pilot_Jet";
+		hiddenSelections[] = {"Camo","insignia"};
+		hiddenSelectionsTextures[] = {"\A3\Characters_F\Common\Data\pilot_suit_rus_co.paa"};
 		class SpeechVariants{
 			class Default{
 				speechSingular[]={
@@ -1731,7 +1731,7 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		role="Crewman";
 		camouflage=2;
 		cost=93000;
-		backpack="";
+		backpack="B_Parachute";
 		weapons[]={
 			"hgun_P07_F",
 			"Throw",
@@ -1762,14 +1762,14 @@ class ADFRC_MD_AMCU_Soldier_Sidearm: ADFRC_MD_AMCU_Soldier_Base{
 		};
 		items[] = {"FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
-			"H_PilotHelmetFighter_B",
+			"H_PilotHelmetFighter_I",
 			"ItemMap",
 			"ItemCompass",
 			"ItemWatch",
 			"ItemRadio"
 		};
 		respawnLinkedItems[]={
-			"H_PilotHelmetFighter_B",
+			"H_PilotHelmetFighter_I",
 			"ItemMap",
 			"ItemCompass",
 			"ItemWatch",
