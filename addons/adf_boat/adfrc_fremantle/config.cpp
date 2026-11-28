@@ -1258,5 +1258,26 @@ class CfgVehicles
 	class adfrc_fremantle_gwot: adfrc_fremantle
 	{
 		faction = "ADFRC_F_GWOT";
+		crew = "ADFRC_GW_RAN_Coxswain";
+		typicalCargo[] = {"ADFRC_GW_RAN_Coxswain"};
+		class Turrets: Turrets
+		{
+			class BoforsTurret: BoforsTurret
+			{
+				gunnerType = "ADFRC_GW_RAN_DeckGunner";
+			};
+			class PortM2Turret: PortM2Turret
+			{
+				gunnerType = "ADFRC_GW_RAN_DeckGunner";
+			};
+			class StbdM2Turret: StbdM2Turret
+			{
+				gunnerType = "ADFRC_GW_RAN_DeckGunner";
+			};
+			class CaptainTurret: CaptainTurret
+			{
+				gunnerType = "ADFRC_GW_RAN_Coxswain";
+			};
+		};
 	};
 };

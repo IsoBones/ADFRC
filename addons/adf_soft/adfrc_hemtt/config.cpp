@@ -141,36 +141,50 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_cargo_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	class ADFRC_hemtt_ammo_GWOT: ADFRC_hemtt_ammo
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_ammo_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	class ADFRC_hemtt_fuel_GWOT: ADFRC_hemtt_fuel
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_fuel_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	class ADFRC_hemtt_transport_GWOT: ADFRC_hemtt_transport
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_transport_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	class ADFRC_hemtt_mover_GWOT: ADFRC_hemtt_mover
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_mover_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	class ADFRC_hemtt_flatbed_GWOT: ADFRC_hemtt_flatbed
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_flatbed_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	class ADFRC_hemtt_box_GWOT: ADFRC_hemtt_box
 	{
 		editorPreview = "\ADF_Soft\adfrc_hemtt\preview\ADFRC_hemtt_box_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Light";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_Light"};
 	};
 	
 ////////////////////// OLD REDUNDANT ADF PCW VERSIONS //////////////////////

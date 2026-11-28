@@ -3221,7 +3221,8 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Tracked\adfrc_abrams\data\editorPreviews\adfrc_m1a1aim_gwot.jpg";
 		faction="ADFRC_F_GWOT";
-		crew="ADFRC_crewman_dpcu";
+		crew="ADFRC_GW_DPCU_Soldier_Crewman";
+		typicalCargo[]={};
 	};
 	class adfrc_m1a2sepv3_md: adfrc_abrams
 	{

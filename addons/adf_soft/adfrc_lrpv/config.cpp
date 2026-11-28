@@ -649,5 +649,7 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Soft\adfrc_lrpv\data\editorPreviews\adfrc_lrpv_m2_GWOT.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_MC_SASR_Light";
+		typicalCargo[]={"ADFRC_GW_MC_SASR_Light"};
 	};
 };
