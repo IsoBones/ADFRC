@@ -49,10 +49,11 @@ class CfgPatches {
 			"ADFRC_Uniform_MC_SASR_Tee",
 			"ADFRC_Uniform_Ghillie_MC_Temperate",
 			"ADFRC_Uniform_Ghillie_MC_Tropical",
-			"ADFRC_Uniform_Ghillie_MC_Arid"
+			"ADFRC_Uniform_Ghillie_MC_Arid",
+			"ADFRC_Uniform_Pilot_Jet"
 		};
 	};
 };
 
 #include "CfgVehicles.hpp"
-#include "CfgWeapons.hpp"
+#include "CfgWeapons.hpp"

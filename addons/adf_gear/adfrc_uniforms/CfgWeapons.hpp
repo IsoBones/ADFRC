@@ -943,4 +943,21 @@ class CfgWeapons{
 			mass=60;
 		};
 	};
+
+	class ADFRC_Uniform_Pilot_Jet: Uniform_Base {
+		displayName="Fighter Pilot Coveralls";
+		author="$STR_ADFRC_AUTHOR";
+		scope=2;
+		scopeArsenal=2;
+		picture="\A3\characters_f_beta\data\ui\icon_U_IR_PilotCoveralls_ca.paa";
+		model="\A3\Characters_F\Common\Suitpacks\suitpack_civilian_F.p3d";
+		hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"\A3\Characters_F\Common\Data\pilot_suit_rus_co.paa"};
+		class ItemInfo: UniformItem{
+			uniformModel="-";
+			uniformClass="ADFRC_Uniform_Pilot_Jet";
+			containerClass="Supply60";
+			mass=80;
+		};
+	};
 };

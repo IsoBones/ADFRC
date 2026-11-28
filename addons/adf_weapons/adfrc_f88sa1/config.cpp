@@ -357,4 +357,30 @@ class CfgWeapons
 			};
 		};
 	};
+	class ADFRC_F88SA1_ta31: ADFRC_F88SA1
+	{
+		scope=1;
+		author="$STR_ADFRC_AUTHOR";
+		class LinkedItems
+		{
+			class LinkedItemsOptic
+			{
+				slot="CowsSlot";
+				item="ADFRC_acog_ta31";
+			};
+		};
+	};
+	class ADFRC_F88SA1_gl_ta31: ADFRC_F88SA1_gl
+	{
+		scope=1;
+		author="$STR_ADFRC_AUTHOR";
+		class LinkedItems
+		{
+			class LinkedItemsOptic
+			{
+				slot="CowsSlot";
+				item="ADFRC_acog_ta31";
+			};
+		};
+	};
 };
