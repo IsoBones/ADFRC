@@ -1166,7 +1166,7 @@ class CfgVehicles{
 		class TransportMagazines {};
 		class TransportWeapons{};
 		reversed = 1;
-		displayName = "ADF Molle Backpack [117g]";
+		displayName = "TBAS T2 Radio Pack [117g]";
 		vehicleClass = Backpacks;
 		mapSize = 2;
 		isbackpack = 1;
@@ -1188,7 +1188,7 @@ class CfgVehicles{
 		scope = 2;
 		scopeArsenal = 2;
 		eden = 2;
-		displayName = "ADF Molle Backpack [117g Slingshot]";
+		displayName = "TBAS T2 Radio Pack [117g Slingshot]";
 		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_molle_bag_117g_slingshot_ca.paa";
 		model = "ADF_Gear_2\adfrc_backpacks\molle_117g_slingshot.p3d";
 		hiddenSelections[] = {""};
@@ -1204,7 +1204,7 @@ class CfgVehicles{
 		scope = 2;
 		scopeArsenal = 2;
 		eden = 2;
-		displayName = "ADF Molle Backpack [ASIP]";
+		displayName = "TBAS T2 Radio Pack [ASIP]";
 		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_molle_bag_asip_ca.paa";
 		model = "ADF_Gear_2\adfrc_backpacks\molle_asip.p3d";
 		hiddenSelections[] = {""};
