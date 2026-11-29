@@ -62,6 +62,8 @@ class Extended_FiredBIS_EventHandlers
 // Vanilla sensor templates (defined at config root by A3 data_f)
 class SensorTemplateActiveRadar;
 class SensorTemplateDataLink;
+class SensorTemplateIR;
+class SensorTemplateVisual;
 
 class CfgAmmo
 {
@@ -326,6 +328,28 @@ class CfgVehicles
 	{
 		author = "ADFRC";
 		model = "\ADF_Boat\adfrc_arafura\adfrc_arafura.p3d";
+		// Damaged / destroyed: mat[] is {normal, damaged, destroyed}; destroyed reuses the damaged look (the death script adds the fire/smoke)
+		class Damage
+		{
+			tex[] = {};
+			mat[] =
+			{
+				"ADF_Boat\adfrc_arafura\data\arafura_hull.rvmat","ADF_Boat\adfrc_arafura\data\arafura_hull_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_hull_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_super.rvmat","ADF_Boat\adfrc_arafura\data\arafura_super_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_super_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_detail.rvmat","ADF_Boat\adfrc_arafura\data\arafura_detail_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_detail_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_bridge.rvmat","ADF_Boat\adfrc_arafura\data\arafura_bridge_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_bridge_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_int.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_typhoon.rvmat","ADF_Boat\adfrc_arafura\data\arafura_typhoon_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_typhoon_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_gun40.rvmat","ADF_Boat\adfrc_arafura\data\arafura_gun40_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_gun40_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\rhib\rhib.rvmat","ADF_Boat\adfrc_arafura\data\rhib\rhib_damage.rvmat","ADF_Boat\adfrc_arafura\data\rhib\rhib_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\rhib\lode_skla.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_int_screen.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_screen.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_screen.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\m2\m2.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\m2\m2_stojan.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_stojan_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_stojan_damage.rvmat",
+				"a3\data_f\glass_veh.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat"
+			};
+		};
 		mapSize = 80;
 		class SpeechVariants
 		{
@@ -529,6 +553,59 @@ class CfgVehicles
 						};
 						typeRecognitionDistance = 6000;
 						// surface search: no ground-clutter filter, otherwise slow ships at sea level drop off the scope
+						groundNoiseDistanceCoef = -1;
+						maxGroundNoiseDistance = -1;
+						minSpeedThreshold = 0;
+						maxSpeedThreshold = 0;
+						angleRangeHorizontal = 360;
+						angleRangeVertical = 90;
+						aimDown = 0;
+						maxTrackableSpeed = 400;
+					};
+					// EO director: identifies surface contacts at range so the ASM can lock (crew eyes alone only ID at ~500 m)
+					class IRSensorComponent: SensorTemplateIR
+					{
+						class AirTarget
+						{
+							minRange = 8000;
+							maxRange = 8000;
+							objectDistanceLimitCoef = -1;
+							viewDistanceLimitCoef = -1;
+						};
+						class GroundTarget
+						{
+							minRange = 8000;
+							maxRange = 8000;
+							objectDistanceLimitCoef = -1;
+							viewDistanceLimitCoef = -1;
+						};
+						typeRecognitionDistance = 8000;
+						groundNoiseDistanceCoef = -1;
+						maxGroundNoiseDistance = -1;
+						minSpeedThreshold = 0;
+						maxSpeedThreshold = 0;
+						angleRangeHorizontal = 360;
+						angleRangeVertical = 90;
+						aimDown = 0;
+						maxTrackableSpeed = 400;
+					};
+					class VisualSensorComponent: SensorTemplateVisual
+					{
+						class AirTarget
+						{
+							minRange = 6000;
+							maxRange = 6000;
+							objectDistanceLimitCoef = -1;
+							viewDistanceLimitCoef = -1;
+						};
+						class GroundTarget
+						{
+							minRange = 6000;
+							maxRange = 6000;
+							objectDistanceLimitCoef = -1;
+							viewDistanceLimitCoef = -1;
+						};
+						typeRecognitionDistance = 6000;
 						groundNoiseDistanceCoef = -1;
 						maxGroundNoiseDistance = -1;
 						minSpeedThreshold = 0;
