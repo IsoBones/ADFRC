@@ -20,3 +20,4 @@ class CfgPatches
 #include "cfgVehicles.hpp"
 #include "sensors.hpp"
 #include "cbaSettings.hpp"
+#include "RscInGameUI_compass.hpp"
