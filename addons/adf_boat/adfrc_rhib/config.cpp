@@ -156,13 +156,15 @@ class CfgVehicles
 				radius = 0.4;
 			};
 		};
+		// Damaged / destroyed: mat[] is {normal, damaged, destroyed}; destroyed reuses the damaged look (the death script adds the fire/smoke)
 		class Damage
 		{
 			tex[] = {};
 			mat[] =
 			{
-				"ADF_Boat\adfrc_rhib\data\rhib.rvmat","ADF_Boat\adfrc_rhib\data\rhib.rvmat","ADF_Boat\adfrc_rhib\data\rhib_destruct.rvmat",
-				"ADF_Boat\adfrc_rhib\data\rhib_dash.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_destruct.rvmat"
+				"ADF_Boat\adfrc_rhib\data\rhib.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\rhib_dash.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\lode_skla.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat"
 			};
 		};
 
