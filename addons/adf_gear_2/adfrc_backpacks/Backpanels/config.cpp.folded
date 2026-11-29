@@ -1,0 +1,175 @@
+class CfgPatches
+{
+	class adfrc_tbas_backpanels
+	{
+		name = "adfrc_tbas_backpanels";
+		author = "$STR_ADF_AUTHOR";
+		requiredAddons[] = {"A3_Data_F_Mod_Loadorder","ADF_Core","ADFRC_Backpacks","adfrc_vests"};
+		units[] = {"adfrc_T2_Backpanel_Alpha", "adfrc_T5_Backpanel_Alpha", "adfrc_T5_Backpanel_Plain", "adfrc_T2_Backpanel_Plain", "adfrc_T5_Backpanel_Echo", "adfrc_T2_Backpanel_Echo", "adfrc_T5_Backpanel_Water", "adfrc_T2_Backpanel_Water", "adfrc_T5_Backpanel_Double", "adfrc_T2_Backpanel_Double", "adfrc_molle_bag_117g_T5_test", "adfrc_molle_bag_117g_slingshot_T5_test", "adfrc_molle_bag_ASIP_T5_test"};
+		weapons[] = {};
+	};
+};
+class CfgVehicles
+{
+	class adfrc_T5_Backpanel;
+	class adfrc_molle_bag_117g;
+	class adfrc_molle_bag_117g_slingshot;
+	class adfrc_molle_bag_ASIP;
+	class adfrc_T5_Backpanel_Alpha: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T5 Backpanel Alpha [Radio]";
+		picture = "\ADF_Gear_2\adfrc_tbas_backpanels\ui\adfrc_tbas_backpanel_alpha_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t5_backpanel_alpha.p3d";
+		hiddenSelections[] = {"camo","camo1","camo2"};
+		hiddenSelectionsTextures[] =
+		{
+			"\ADF_Gear_2\adfrc_vests\TBAS_T5\Textures\TBAS_T5_AMCU_CO.paa",
+			"\ADF_Gear_2\adfrc_tbas_backpanels\data\paraclete50_mc_co.paa",
+			"\ADF_Gear_2\adfrc_tbas_backpanels\data\soflcs_smoke_mc_co.paa"
+		};
+	};
+	class adfrc_T2_Backpanel_Alpha: adfrc_T5_Backpanel_Alpha
+	{
+		displayName = "TBAS T2 Backpanel Alpha [Radio]";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t2_backpanel_alpha.p3d";
+	};
+	class adfrc_T5_Backpanel_Plain: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T5 Backpanel Plain";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t5_backpanel_plain.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_vests\TBAS_T5\Textures\TBAS_T5_AMCU_CO.paa"};
+		maximumLoad = 60;
+		mass = 5;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T2_Backpanel_Plain: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T2 Backpanel Plain";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t2_backpanel_plain.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_vests\TBAS_T5\Textures\TBAS_T5_AMCU_CO.paa"};
+		maximumLoad = 60;
+		mass = 5;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T5_Backpanel_Echo: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T5 Backpanel Echo [Dangler]";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t5_backpanel_echo.p3d";
+		hiddenSelections[] = {"camo", "camo1"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_vests\TBAS_T5\Textures\TBAS_T5_AMCU_CO.paa", "\ADF_Gear_2\adfrc_tbas_backpanels\data\cag_dangler_co.paa"};
+		maximumLoad = 80;
+		mass = 6;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T2_Backpanel_Echo: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T2 Backpanel Echo [Dangler]";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t2_backpanel_echo.p3d";
+		hiddenSelections[] = {"camo", "camo1"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_vests\TBAS_T5\Textures\TBAS_T5_AMCU_CO.paa", "\ADF_Gear_2\adfrc_tbas_backpanels\data\cag_dangler_co.paa"};
+		maximumLoad = 80;
+		mass = 6;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T5_Backpanel_Water: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T5 Backpanel Hydration";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t5_backpanel_water.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_tbas_backpanels\data\ferro_water_co.paa"};
+		maximumLoad = 60;
+		mass = 6;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T2_Backpanel_Water: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T2 Backpanel Hydration";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t2_backpanel_water.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_tbas_backpanels\data\ferro_water_co.paa"};
+		maximumLoad = 60;
+		mass = 6;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T5_Backpanel_Double: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T5 Backpanel Double Zip";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t5_backpanel_double.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_tbas_backpanels\data\ferro_double_co.paa"};
+		maximumLoad = 120;
+		mass = 8;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_T2_Backpanel_Double: adfrc_T5_Backpanel
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		eden = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "TBAS T2 Backpanel Double Zip";
+		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_t5_backpanel_ca.paa";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\tbas_t2_backpanel_double.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_tbas_backpanels\data\ferro_double_co.paa"};
+		maximumLoad = 120;
+		mass = 8;
+		tf_hasLRradio = 0;
+	};
+	class adfrc_molle_bag_117g_T5_test: adfrc_molle_bag_117g
+	{
+		displayName = "TBAS T5 Radio Pack [117g] [test]";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\molle_117g_t5.p3d";
+	};
+	class adfrc_molle_bag_117g_slingshot_T5_test: adfrc_molle_bag_117g_slingshot
+	{
+		displayName = "TBAS T5 Radio Pack [117g Slingshot] [test]";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\molle_117g_slingshot_t5.p3d";
+	};
+	class adfrc_molle_bag_ASIP_T5_test: adfrc_molle_bag_ASIP
+	{
+		displayName = "TBAS T5 Radio Pack [ASIP] [test]";
+		model = "\ADF_Gear_2\adfrc_tbas_backpanels\molle_asip_t5.p3d";
+	};
+};

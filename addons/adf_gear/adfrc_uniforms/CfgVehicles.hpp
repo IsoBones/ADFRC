@@ -685,7 +685,7 @@ class CfgVehicles{
 
     class ADFRC_Uniform_G3_MulticamTrop : ADFRC_Uniform_G3_AMCU {
 		author                     = "$STR_ADFRC_AUTHOR";
-		uniformClass               = "ADFRC_Uniform_G3_Multicam";
+		uniformClass               = "ADFRC_Uniform_G3_MulticamTrop";
 
 		hiddenSelectionsTextures[] = {
 			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
@@ -701,7 +701,7 @@ class CfgVehicles{
 
     class ADFRC_Uniform_G3_AMP : ADFRC_Uniform_G3_AMCU {
 		author                     = "$STR_ADFRC_AUTHOR";
-		uniformClass               = "ADFRC_Uniform_G3_Multicam";
+		uniformClass               = "ADFRC_Uniform_G3_AMP";
 
 		hiddenSelectionsTextures[] = {
 			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
@@ -717,7 +717,7 @@ class CfgVehicles{
 
     class ADFRC_Uniform_G3_Green : ADFRC_Uniform_G3_AMCU {
 		author                     = "$STR_ADFRC_AUTHOR";
-		uniformClass               = "ADFRC_Uniform_G3_Multicam";
+		uniformClass               = "ADFRC_Uniform_G3_Green";
 
 		hiddenSelectionsTextures[] = {
 			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
@@ -935,7 +935,7 @@ class CfgVehicles{
 
     class ADFRC_Uniform_G3_MulticamTrop_Rolled : ADFRC_Uniform_G3_AMCU_Rolled {
 		author                     = "$STR_ADFRC_AUTHOR";
-		uniformClass               = "ADFRC_Uniform_G3_Multicam_Rolled";
+		uniformClass               = "ADFRC_Uniform_G3_MulticamTrop_Rolled";
 
 		hiddenSelectionsTextures[] = {
 			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
@@ -950,7 +950,7 @@ class CfgVehicles{
 
     class ADFRC_Uniform_G3_AMP_Rolled : ADFRC_Uniform_G3_AMCU_Rolled {
 		author                     = "$STR_ADFRC_AUTHOR";
-		uniformClass               = "ADFRC_Uniform_G3_Multicam_Rolled";
+		uniformClass               = "ADFRC_Uniform_G3_AMP_Rolled";
 
 		hiddenSelectionsTextures[] = {
 			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
@@ -966,7 +966,7 @@ class CfgVehicles{
 
     class ADFRC_Uniform_G3_Green_Rolled : ADFRC_Uniform_G3_AMCU_Rolled {
 		author                     = "$STR_ADFRC_AUTHOR";
-		uniformClass               = "ADFRC_Uniform_G3_Multicam_Rolled";
+		uniformClass               = "ADFRC_Uniform_G3_Green_Rolled";
 
 		hiddenSelectionsTextures[] = {
 			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
@@ -978,7 +978,6 @@ class CfgVehicles{
 			""
 		};
 	};
-	
 	class ADFRC_Uniform_G3_MMP_Rolled : ADFRC_Uniform_G3_AMCU_Rolled {
 		author                     = "$STR_ADFRC_AUTHOR";
 		uniformClass               = "ADFRC_Uniform_G3_MMP_Rolled";
@@ -1143,8 +1142,6 @@ class CfgVehicles{
 		nakedUniform="U_BasicBody";
 		vehicleClass="MenRecon";
 		canHideBodies = true;
-		
-		
 		//model                      = "\adf_gear\adfrc_uniforms\crye_g3.p3d";
 		uniformClass               = "ADFRC_Uniform_G3_AMCU";
 
@@ -1200,8 +1197,6 @@ class CfgVehicles{
 		nakedUniform="U_BasicBody";
 		vehicleClass="MenRecon";
 		canHideBodies = true;
-		
-		
 		model                      = "\adf_gear\adfrc_uniforms\crye_g3.p3d";
 		uniformClass               = "ADFRC_Uniform_G3_AMCU_Rolled";
 
@@ -1437,10 +1432,6 @@ class CfgVehicles{
 		nakedUniform="U_BasicBody";
 		vehicleClass="MenRecon";
 		canHideBodies = true;
-		
-		
-		
-		
 		model                      = "\adf_gear\adfrc_uniforms\crye_g3.p3d";
 		uniformClass               = "ADFRC_Uniform_MC";
 
@@ -1483,9 +1474,6 @@ class CfgVehicles{
 		nakedUniform="U_BasicBody";
 		vehicleClass="MenRecon";
 		canHideBodies = true;
-		
-		
-		
 		model                      = "\adf_gear\adfrc_uniforms\crye_g3.p3d";
 		uniformClass               = "ADFRC_Uniform_MC_Rolled";
 
@@ -1536,70 +1524,6 @@ class CfgVehicles{
 		hiddenSelectionsTextures[]={
 			"\ADF_Gear\adfrc_uniforms\data\uniform_mc_flagless_co.paa",
 			"\ADF_Gear\adfrc_uniforms\data\basicbody_sasr_co.paa"
-		};
-	};
-	class ADFRC_Uniform_G3_MC_UT_Base: ADFRC_Uniform_G3_AMCU
-	{
-		displayName="Combat Dress (MC)(Untucked)";
-		author="ADF Recut";
-		scope=1;
-		scopeCurator=1;
-		scopeArsenal=2;
-		uniformClass="ADFRC_Uniform_G3_MC_UT";
-		hiddenSelections[]=
-		{
-			"Gloves_1",
-			"Pants_1",
-			"Skin_1",
-			"Shoes_1",
-			"Shirt_1",
-			"Shirt_2",
-			"Shirt_3",
-			"Shirt_4",
-			"insignia",
-			"clan"
-		};
-		hiddenSelectionsTextures[]=
-		{
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Pants_Multicam_co.paa",
-			"",
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Boots_Coyote_Brown_co.paa",
-            "\ADF_Gear\adfrc_uniforms\data\Crye_G3_Shirt_Multicam_co.paa",
-			"",
-			"",
-			""
-		};
-	};
-	class ADFRC_Uniform_G3_MC_UT_Rolled_Base: ADFRC_Uniform_G3_AMCU
-	{
-		displayName="Combat Dress (MC)(Rolled)(Untucked)";
-		author="ADF Recut";
-		scope=1;
-		scopeCurator=1;
-		scopeArsenal=2;
-		uniformClass="ADFRC_Uniform_G3_MC_UT_Rolled";
-		hiddenSelections[]=
-		{
-			"Gloves_1",
-			"Pants_1",
-			"Shoes_1",
-			"Shirt_1",
-			"Shirt_2",
-			"Shirt_3",
-			"Shirt_4",
-			"insignia",
-			"clan"
-		};
-		hiddenSelectionsTextures[]=
-		{
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Gloves_Grey_co.paa",
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Pants_Multicam_co.paa",
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Boots_Coyote_Brown_co.paa",
-            "",
-			"\ADF_Gear\adfrc_uniforms\data\Crye_G3_Shirt_Multicam_co.paa",
-			"",
-			""
 		};
 	};
 	class ADFRC_MD_SASR_Sniper_Temperate_Base: ADFRC_Soldier_Base_F{
@@ -1691,5 +1615,478 @@ class CfgVehicles{
 			"\ADF_Gear\adfrc_uniforms\data\uniform_mc_flagless_co.paa",
 			"\a3\characters_f\common\data\ghillie_1_ca.paa"
 		};
+	};
+
+	class ADFRC_GW_DPCU_Soldier_Base: ADFRC_Uniform_G3_DPC{
+		displayName="DPCU Soldier Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_Infantry_RAR_DPCU";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+	};
+	class ADFRC_GW_DPCU_Soldier_Rolled_Base: ADFRC_Uniform_G3_DPC_Rolled{
+		displayName="DPCU Soldier Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_Infantry_RAR_DPCU";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+	};
+	class ADFRC_GW_DPCU_Recon_Base: ADFRC_Uniform_G3_DPC{
+		displayName="DPCU Recon Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_Infantry_RAR_DPCU";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		camouflage=0.60000002;
+		detectSkill=18;
+		threat[]={0.80000001,0.20000001,0.20000001};
+	};
+	class ADFRC_GW_DPDU_Soldier_Base: ADFRC_Uniform_G3_DPD_Middle_East{
+		displayName="DPDU Soldier Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_Infantry_RAR_DPDU";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+	};
+	class ADFRC_GW_DPDU_Soldier_Rolled_Base: ADFRC_Uniform_G3_DPD_Middle_East_Rolled{
+		displayName="DPDU Soldier Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_Infantry_RAR_DPDU";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+	};
+	class ADFRC_GW_DPDU_Recon_Base: ADFRC_Uniform_G3_DPD_Middle_East{
+		displayName="DPDU Recon Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_Infantry_RAR_DPDU";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		camouflage=0.60000002;
+		detectSkill=18;
+		threat[]={0.80000001,0.20000001,0.20000001};
+	};
+	class ADFRC_GW_MC_CDO_Base: ADFRC_Uniform_G3_Multicam{
+		displayName="MC CDO Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_2CDO_MCP";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.3,0.3};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MC_CDO_Rolled_Base: ADFRC_Uniform_G3_Multicam_Rolled{
+		displayName="MC CDO Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_2CDO_MCP";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.3,0.3};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MCD_CDO_Base: ADFRC_Uniform_G3_Multicam_Dirty{
+		displayName="MCD CDO Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_2CDO_MCP";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.3,0.3};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MCD_CDO_Rolled_Base: ADFRC_Uniform_G3_Multicam_Dirty_Rolled{
+		displayName="MCD CDO Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_2CDO_MCP";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.3,0.3};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MC_SASR_Base: ADFRC_Uniform_G3_Multicam{
+		displayName="MC SASR Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MC_SASR_Rolled_Base: ADFRC_Uniform_G3_Multicam_Rolled{
+		displayName="MC SASR Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MCD_SASR_Base: ADFRC_Uniform_G3_Multicam_Dirty{
+		displayName="MCD SASR Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MCD_SASR_Rolled_Base: ADFRC_Uniform_G3_Multicam_Dirty_Rolled{
+		displayName="MCD SASR Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_AMP_SASR_Base: ADFRC_Uniform_G3_AMP{
+		displayName="AMP SASR Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_AMP_SASR_Rolled_Base: ADFRC_Uniform_G3_AMP_Rolled{
+		displayName="AMP SASR Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MTS_SASR_Base: ADFRC_Uniform_G3_MTS{
+		displayName="MTS SASR Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_MTS_SASR_Rolled_Base: ADFRC_Uniform_G3_MTS_Rolled{
+		displayName="MTS SASR Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_SpecialForces_SASR";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+		class SpeechVariants{
+			class Default{
+				speechSingular[]={
+					"veh_infantry_SF_s"
+				};
+				speechPlural[]={
+					"veh_infantry_SF_p"
+				};
+			};
+		};
+		textSingular="$STR_A3_nameSound_veh_infantry_SF_s";
+		textPlural="$STR_A3_nameSound_veh_infantry_SF_p";
+		nameSound="veh_infantry_SF_s";
+		accuracy=3;
+		threat[]={0.80000001,0.1,0.1};
+		camouflage=1;
+		detectSkill=18;
+		vehicleClass="MenRecon";
+		canHideBodies = true;
+	};
+	class ADFRC_GW_DPN_Soldier_Base: ADFRC_Uniform_G3_DPN{
+		displayName="DPN Sailor Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_RAN_DPN";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+	};
+	class ADFRC_GW_DPN_Soldier_Rolled_Base: ADFRC_Uniform_G3_DPN_Rolled{
+		displayName="DPN Sailor Rolled Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		faction="ADFRC_F_GWOT";
+		editorSubcategory="ADFRC_GW_RAN_DPN";
+		modelSides[] = {3,2,1,0};
+		nakedUniform="U_BasicBody";
+	};
+
+	class ADFRC_Uniform_Pilot_Jet: ADFRC_Soldier_Base_F {
+		displayName="Fighter Pilot Base";
+		author="$STR_ADFRC_AUTHOR";
+		scope=1;
+		scopeCurator=1;
+		modelSides[] = {3,2,1,0};
+		model="\A3\characters_F\Common\pilot_f.p3d";
+		uniformClass="ADFRC_Uniform_Pilot_Jet";
+		hiddenSelections[] = {"Camo","insignia"};
+		hiddenSelectionsTextures[] = {"\A3\Characters_F\Common\Data\pilot_suit_rus_co.paa"};
 	};
 };

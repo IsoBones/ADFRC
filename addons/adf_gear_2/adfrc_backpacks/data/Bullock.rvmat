@@ -3,7 +3,7 @@ diffuse[]={1,1,1,1};
 forcedDiffuse[]={0,0,0,0};
 emmisive[]={0,0,0,1};
 specular[]={1,1,1,1};
-specularPower=100;
+specularPower=40;
 PixelShaderID="Super";
 VertexShaderID="Super";
 class Stage1
@@ -37,7 +37,7 @@ class Stage3
 };
 class Stage4
 {
-	texture="#(argb,8,8,3)color(1,1,1,1,AS)";
+	texture="ADF_Gear_2\adfrc_backpacks\data\bullock_as.paa";
 	uvSource="tex";
 	class uvTransform
 	{
@@ -49,7 +49,7 @@ class Stage4
 };
 class Stage5
 {
-	texture="ADF_Gear_2\adfrc_backpacks\data\bullock_smdi.paa";
+	texture="#(argb,8,8,3)color(1,0.02,0.22,1,SMDI)";
 	uvSource="tex";
 	class uvTransform
 	{

@@ -1,0 +1,8 @@
+PASGT vest model and source textures
+"body armor flak jacket (remaster)" by marko1937
+https://www.fab.com/listings/7f8dfc3f-4915-462b-90d6-d28d75eed5a1
+Licence: Creative Commons Attribution (CC-BY), as listed on Fab. The licence version is not stated on the listing.
+
+Changes by ADF Re-Cut: single vest extracted, refitted to the ADFRC Crye G3, LODs and shadow LODs added,
+textures converted for Arma 3 (nohq/smdi/as), DPCU and 3-colour desert camo added (procedural, projected),
+M81 woodland and 6-colour desert colourways kept from the source.

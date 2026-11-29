@@ -61,7 +61,37 @@ class CfgPatches{
 			"ADFRC_BP_Assault_AMCU_1",
 			"ADFRC_BP_TacBag_AMCU_1",
 			"adfrc_T5_Backpanel",
-			"adfrc_JPC_Backpanel"
+			"adfrc_JPC_Backpanel",
+			"adfrc_ada85l_amcu",
+			"adfrc_ada85l_amcu_dark",
+			"adfrc_ada85l_amcu_light",
+			"adfrc_ada85l_amcu_worn",
+			"adfrc_mr3day_amcu",
+			"adfrc_T2_Backpanel_Alpha",
+			"adfrc_T5_Backpanel_Alpha",
+			"adfrc_T5_Backpanel_Plain",
+			"adfrc_T2_Backpanel_Plain",
+			"adfrc_T5_Backpanel_Echo",
+			"adfrc_T2_Backpanel_Echo",
+			"adfrc_T5_Backpanel_Water",
+			"adfrc_T2_Backpanel_Water",
+			"adfrc_T5_Backpanel_Double",
+			"adfrc_T2_Backpanel_Double",
+			"adfrc_molle_bag_117g_T5",
+			"adfrc_molle_bag_117g_slingshot_T5",
+			"adfrc_molle_bag_ASIP_T5",
+			"adfrc_T5_Backpanel_Water_MC",
+			"adfrc_T5_Backpanel_Water_Tan",
+			"adfrc_T5_Backpanel_Double_MC",
+			"adfrc_T5_Backpanel_Double_Tan",
+			"adfrc_T5_Backpanel_Echo_MC",
+			"adfrc_T5_Backpanel_Plain_MC",
+			"adfrc_T2_Backpanel_Water_MC",
+			"adfrc_T2_Backpanel_Water_Tan",
+			"adfrc_T2_Backpanel_Double_MC",
+			"adfrc_T2_Backpanel_Double_Tan",
+			"adfrc_T2_Backpanel_Echo_MC",
+			"adfrc_T2_Backpanel_Plain_MC"
 		};
 		weapons[]={};
 	};
@@ -1166,7 +1196,7 @@ class CfgVehicles{
 		class TransportMagazines {};
 		class TransportWeapons{};
 		reversed = 1;
-		displayName = "ADF Molle Backpack [117g]";
+		displayName = "TBAS T2 Radio Pack [117g]";
 		vehicleClass = Backpacks;
 		mapSize = 2;
 		isbackpack = 1;
@@ -1188,7 +1218,7 @@ class CfgVehicles{
 		scope = 2;
 		scopeArsenal = 2;
 		eden = 2;
-		displayName = "ADF Molle Backpack [117g Slingshot]";
+		displayName = "TBAS T2 Radio Pack [117g Slingshot]";
 		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_molle_bag_117g_slingshot_ca.paa";
 		model = "ADF_Gear_2\adfrc_backpacks\molle_117g_slingshot.p3d";
 		hiddenSelections[] = {""};
@@ -1204,7 +1234,7 @@ class CfgVehicles{
 		scope = 2;
 		scopeArsenal = 2;
 		eden = 2;
-		displayName = "ADF Molle Backpack [ASIP]";
+		displayName = "TBAS T2 Radio Pack [ASIP]";
 		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_molle_bag_asip_ca.paa";
 		model = "ADF_Gear_2\adfrc_backpacks\molle_asip.p3d";
 		hiddenSelections[] = {""};
@@ -1227,8 +1257,8 @@ class CfgVehicles{
 		mapSize = 2;
 		vehicleClass = "Backpacks";
 		allowedSlots[] = {901};
-		model = "ADF_Gear_2\adfrc_backpacks\bp_1.p3d";
-		displayName = "Combat Pack";
+		model = "\ADF_Gear_2\adfrc_backpacks\Backpanels\tbas_t2_backpanel_double.p3d";	// was bp_1.p3d (placeholder), now the T2 Double Zip back panel
+		displayName = "TBAS T2 Backpanel Double Zip (Combat)";
 		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_bp_placeholder_amcu_1_ca.paa";
 		icon  = "";
 		hiddenSelections[] = {};
@@ -1247,8 +1277,8 @@ class CfgVehicles{
 		mapSize = 2;
 		vehicleClass = "Backpacks";
 		allowedSlots[] = {901};
-		model = "ADF_Gear_2\adfrc_backpacks\bp_2.p3d";
-		displayName = "Hydration Carrier";
+		model = "\ADF_Gear_2\adfrc_backpacks\Backpanels\tbas_t2_backpanel_water.p3d";	// was bp_2.p3d (placeholder), now the T2 Hydration back panel
+		displayName = "TBAS T2 Backpanel Hydration";
 		picture = "\ADF_Gear_2\adfrc_backpacks\ui\adfrc_bp_hydration_amcu_1_ca.paa";
 		icon  = "";
 		hiddenSelections[] = {};
@@ -1328,4 +1358,9 @@ class CfgVehicles{
 		maximumLoad = 100;
 		mass=05;
 	};
+
+	// new gear, one folder per item
+	#include "ADA85L\ADA85L.hpp"
+	#include "MR3Day\MR3Day.hpp"
+	#include "Backpanels\Backpanels.hpp"
 };

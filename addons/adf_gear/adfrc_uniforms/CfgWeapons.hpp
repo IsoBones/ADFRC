@@ -126,8 +126,8 @@ class CfgWeapons{
 	class ADFRC_Uniform_AMCU: Uniform_Base{
 		displayName="Combat Dress (AMCU)";
 		author="$STR_ADFRC_AUTHOR";
-		scope=2;
-		scopeCurator=2;
+		scope=1;
+		scopeCurator=1;
 		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_AMCU.paa";
 		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[] = {
@@ -146,8 +146,8 @@ class CfgWeapons{
 	class ADFRC_Uniform_AMCU_Rolled: Uniform_Base{
 		displayName="Combat Dress (AMCU)(Rolled Sleeves)";
 		author="$STR_ADFRC_AUTHOR";
-		scope=2;
-		scopeCurator=2;
+		scope=1;
+		scopeCurator=1;
 		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_AMCU_Rolled.paa";
 		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[] = {
@@ -166,8 +166,8 @@ class CfgWeapons{
 	class ADFRC_Uniform_AMCU_RAR_Tee: Uniform_Base{
 		displayName="Combat Dress (AMCU)(Tee-RAR)";
 		author="$STR_ADF_AUTHOR";
-		scope=2;
-		scopeCurator=2;
+		scope=1;
+		scopeCurator=1;
 		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_AMCU_RAR_Tee.paa";
 		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[] = {
@@ -183,51 +183,11 @@ class CfgWeapons{
 			mass=40;
 		};
 	};
-	class ADFRC_Uniform_AMCU_Flagless: Uniform_Base{
-		displayName="Combat Dress (AMCU)";
-		author="$STR_ADFRC_AUTHOR";
-		scope=1;
-		scopeCurator=1;
-		picture="\ADF_Gear\adfrc_uniforms\ui\wip_ca.paa";
-		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
-		hiddenSelections[] = {
-			"camo"
-		};
-		hiddenSelectionsTextures[] = {
-			"\A3\Characters_F\Common\Suitpacks\data\suitpack_soldier_blufor_co.paa"
-		};
-		class ItemInfo: UniformItem{
-			uniformModel="-";
-			uniformClass="ADFRC_MD_AMCU_Recon_Base";
-			containerClass="Supply40";
-			mass=40;
-		};
-	};
-	class ADFRC_Uniform_AMCU_Flagless_Rolled: Uniform_Base{
-		displayName="Combat Dress (AMCU)(Rolled Sleeves)";
-		author="$STR_ADFRC_AUTHOR";
-		scope=1;
-		scopeCurator=1;
-		picture="\ADF_Gear\adfrc_uniforms\ui\wip_ca.paa";
-		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
-		hiddenSelections[] = {
-			"camo"
-		};
-		hiddenSelectionsTextures[] = {
-			"\A3\Characters_F\Common\Suitpacks\data\suitpack_soldier_blufor_co.paa"
-		};
-		class ItemInfo: UniformItem{
-			uniformModel="-";
-			uniformClass="ADFRC_MD_AMCU_Recon_Rolled_Base";
-			containerClass="Supply40";
-			mass=40;
-		};
-	};
 	class ADFRC_Uniform_AMCU_CDO_Tee: Uniform_Base{
 		displayName="Combat Dress (AMCU)(Tee-CDO)";
 		author="$STR_ADF_AUTHOR";
-		scope=2;
-		scopeCurator=2;
+		scope=1;
+		scopeCurator=1;
 		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_AMCU_CDO_Tee.paa";
 		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[] = {
@@ -343,7 +303,7 @@ class CfgWeapons{
 		author="$STR_ADFRC_AUTHOR";
 		scope=2;
 		scopeArsenal=2;
-		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_G3_AMCU.paa";
+		picture="\ADF_Gear\adfrc_uniforms\ui\adfrc_uniform_g3_amcu_ca.paa";
 		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
 		hiddenSelections[]={
 			"camo"
@@ -757,50 +717,6 @@ class CfgWeapons{
 			mass=40;
 		};
 	};
-	class ADFRC_Uniform_G3_MC_UT: Uniform_Base
-	{
-		displayName="Combat Dress (MC)(Untucked)";
-		author="ADF Recut";
-		scope=1;
-		scopeCurator=1;
-		scopeArsenal=2;
-		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_MC.paa";
-		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
-		hiddenSelections[] = {
-			"camo"
-		};
-		hiddenSelectionsTextures[] = {
-			"\A3\Characters_F\Common\Suitpacks\data\suitpack_soldier_blufor_co.paa"
-		};
-		class ItemInfo: UniformItem{
-			uniformModel="-";
-			uniformClass="ADFRC_Uniform_G3_MC_UT_Base";
-			containerClass="Supply40";
-			mass=40;
-		};
-	};
-	class ADFRC_Uniform_G3_MC_UT_Rolled: Uniform_Base
-	{
-		displayName="Combat Dress (MC)(Rolled)(Untucked)";
-		author="ADF Recut";
-		scope=1;
-		scopeCurator=1;
-		scopeArsenal=2;
-		picture="\ADF_Gear\adfrc_uniforms\ui\ADFRC_Uniform_MC_Rolled.paa";
-		model="\A3\Characters_F\Common\Suitpacks\suitpack_universal_F.p3d";
-		hiddenSelections[] = {
-			"camo"
-		};
-		hiddenSelectionsTextures[] = {
-			"\A3\Characters_F\Common\Suitpacks\data\suitpack_soldier_blufor_co.paa"
-		};
-		class ItemInfo: UniformItem{
-			uniformModel="-";
-			uniformClass="ADFRC_Uniform_G3_MC_UT_Rolled_Base";
-			containerClass="Supply40";
-			mass=40;
-		};
-	};
 	class ADFRC_Uniform_Ghillie_MC_Temperate: Uniform_Base{
 		displayName="Ghillie Suit (MC-Temperate)";
 		author="$STR_ADFRC_AUTHOR";
@@ -941,6 +857,23 @@ class CfgWeapons{
 			containerClass="Supply80";
 			uniformType="Neopren";
 			mass=60;
+		};
+	};
+
+	class ADFRC_Uniform_Pilot_Jet: Uniform_Base {
+		displayName="Fighter Pilot Coveralls";
+		author="$STR_ADFRC_AUTHOR";
+		scope=2;
+		scopeArsenal=2;
+		picture="\A3\characters_f_beta\data\ui\icon_U_IR_PilotCoveralls_ca.paa";
+		model="\A3\Characters_F\Common\Suitpacks\suitpack_civilian_F.p3d";
+		hiddenSelections[]={"camo"};
+		hiddenSelectionsTextures[]={"\A3\Characters_F\Common\Data\pilot_suit_rus_co.paa"};
+		class ItemInfo: UniformItem{
+			uniformModel="-";
+			uniformClass="ADFRC_Uniform_Pilot_Jet";
+			containerClass="Supply60";
+			mass=80;
 		};
 	};
 };
