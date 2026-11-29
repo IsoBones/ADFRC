@@ -13,7 +13,7 @@
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\ADFRC_MD_MC_SASR_F.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_BP_hydration_AMCU_1";
+		backpack="adfrc_patrol_bullock_mc";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_14_SpecterKF_PEQ",
 			"ADFRC_WP_G19_FK_Comp",
@@ -65,7 +65,7 @@
 		items[] = {"FirstAidKit", "FirstAidKit", "FirstAidKit", "FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_Operator",
+			"ADFRC_FCPC_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -76,7 +76,7 @@
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_Operator",
+			"ADFRC_FCPC_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -133,8 +133,8 @@ class ADFRC_MD_MC_SASR_Light: ADFRC_MD_MC_SASR_Base{
 		};
 		items[] = {"FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
-			"H_Cap_oli_hs",
-			"ADFRC_JPC_ENG",
+			"adfrc_truckercap_grn",
+			"ADFRC_Slickster_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -143,8 +143,8 @@ class ADFRC_MD_MC_SASR_Light: ADFRC_MD_MC_SASR_Base{
 			"ItemRadio"
 		};
 		respawnLinkedItems[]={
-			"H_Cap_oli_hs",
-			"ADFRC_JPC_ENG",
+			"adfrc_truckercap_grn",
+			"ADFRC_Slickster_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -200,8 +200,8 @@ class ADFRC_MD_MC_SASR_Light_Tee: ADFRC_MD_MC_SASR_Tee_Base{
 		};
 		items[] = {"FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
-			"H_Cap_oli_hs",
-			"ADFRC_JPC_ENG",
+			"adfrc_truckercap_grn",
+			"ADFRC_Slickster_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -210,8 +210,8 @@ class ADFRC_MD_MC_SASR_Light_Tee: ADFRC_MD_MC_SASR_Tee_Base{
 			"ItemRadio"
 		};
 		respawnLinkedItems[]={
-			"H_Cap_oli_hs",
-			"ADFRC_JPC_ENG",
+			"adfrc_truckercap_grn",
+			"ADFRC_Slickster_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -282,7 +282,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		items[] = {"FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
 			"H_Booniehat_khk_hs",
-			"ADFRC_JPC_ENG",
+			"ADFRC_Mayflower_MC",
 			"adfrc_facewear_Balaclava_amc_2",
 			"ItemMap",
 			"ItemGPS",
@@ -293,7 +293,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"H_Booniehat_khk_hs",
-			"ADFRC_JPC_ENG",
+			"ADFRC_Mayflower_MC",
 			"adfrc_facewear_Balaclava_amc_2",
 			"ItemMap",
 			"ItemGPS",
@@ -363,7 +363,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		items[] = {"FirstAidKit", "FirstAidKit", "FirstAidKit", "FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_3_Aus",
-			"ADFRC_JPC_Commando_CQB",
+			"ADFRC_CPC_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -374,7 +374,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_3_Aus",
-			"ADFRC_JPC_Commando_CQB",
+			"ADFRC_CPC_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -444,7 +444,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		items[] = {"FirstAidKit", "FirstAidKit", "FirstAidKit", "FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_3_Aus",
-			"ADFRC_JPC_Commando_CQB",
+			"ADFRC_LV119_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -455,7 +455,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_3_Aus",
-			"ADFRC_JPC_Commando_CQB",
+			"ADFRC_LV119_MC",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -475,7 +475,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\ADFRC_MD_MC_SASR_Grenadier.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_T5_backpanel";
+		backpack="adfrc_patrol_bullock_mc";
 		weapons[]={
 			"ADFRC_WP_M4A5_203_BLK_Aimpoint_PEQ",
 			"ADFRC_WP_G19_FK_Comp",
@@ -544,7 +544,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_PatrolCom",
+			"ADFRC_SPC_MC",
 			"adfrc_facewear_Bala_cbr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -556,7 +556,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_PatrolCom",
+			"ADFRC_SPC_MC",
 			"adfrc_facewear_Bala_cbr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -628,7 +628,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		items[] = {"FirstAidKit", "FirstAidKit"};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_LMG",
+			"ADFRC_MMACR_MC",
 			"adfrc_facewear_Bala_cbr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -639,7 +639,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_LMG",
+			"ADFRC_MMACR_MC",
 			"adfrc_facewear_Bala_cbr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -659,7 +659,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		role="Rifleman";
 		cost=250000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_molle_bag_117G";
+		backpack="adfrc_patrol_bullock_mc_177";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_14_SpecterKF_PEQ",
 			"ADFRC_WP_USP_WL",
@@ -716,7 +716,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_PatrolCom",
+			"ADFRC_LV_MBAV_MC",
 			"adfrc_facewear_Bala_cbr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -728,7 +728,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_PatrolCom",
+			"ADFRC_LV_MBAV_MC",
 			"adfrc_facewear_Bala_cbr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -749,7 +749,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		role="Rifleman";
 		cost=250000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_molle_bag_ASIP";
+		backpack="adfrc_patrol_bullock_mc_177";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_10_T2M_PEQ",
 			"ADFRC_WP_G19_FK_Comp",
@@ -806,7 +806,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_TL",
+			"ADFRC_CPC_Tan",
 			"adfrc_facewear_Bala_rgr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -818,7 +818,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_TL",
+			"ADFRC_CPC_Tan",
 			"adfrc_facewear_Bala_rgr_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -904,7 +904,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_CFA",
+			"ADFRC_FCPC_Tan",
 			"adfrc_facewear_Bala_blk_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -915,7 +915,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_4_Aus",
-			"ADFRC_JPC_CFA",
+			"ADFRC_FCPC_Tan",
 			"adfrc_facewear_Bala_blk_ess_1",
 			"ItemMap",
 			"ItemGPS",
@@ -1017,7 +1017,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_1_Aus",
-			"ADFRC_JPC_ENG",
+			"ADFRC_SPC_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -1028,7 +1028,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_1_Aus",
-			"ADFRC_JPC_ENG",
+			"ADFRC_SPC_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -1046,7 +1046,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\MC_SASR_Breacher.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_BP_Assault_AMCU_1";
+		backpack="adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_10_T2_WMLx",
 			"ADFRC_WP_G19_FK_Comp",
@@ -1104,7 +1104,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		"Toolkit"};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_5_Aus",
-			"ADFRC_JPC_Breacher",
+			"ADFRC_LV119_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -1115,7 +1115,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_5_Aus",
-			"ADFRC_JPC_Breacher",
+			"ADFRC_LV119_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -1134,7 +1134,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		editorPreview = "\ADF_Units\data\editorPreviews\MD\MC_SASR_Breacher.jpg";
 		role="Rifleman";
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat
-		backpack="ADFRC_BP_Assault_AMCU_1";
+		backpack="adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_WP_M4A5_Troy_10_T2_WMLx",
 			"ADFRC_WP_G19_FK_Comp",
@@ -1192,7 +1192,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		"Toolkit"};
 		linkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_5_Aus",
-			"ADFRC_JPC_Breacher",
+			"ADFRC_MMACR_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",
@@ -1203,7 +1203,7 @@ class ADFRC_MD_MC_SASR_Scout: ADFRC_MD_MC_SASR_Base{
 		};
 		respawnLinkedItems[]={
 			"adfrc_opscore_marine_Snakeskin_Tan_ct_5_Aus",
-			"ADFRC_JPC_Breacher",
+			"ADFRC_MMACR_Tan",
 			"adfrc_facewear_Bala_cbr_gatorz_1",
 			"ItemMap",
 			"ItemGPS",

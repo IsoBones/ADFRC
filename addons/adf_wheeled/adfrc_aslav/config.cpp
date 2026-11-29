@@ -4106,42 +4106,56 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_25_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	class adfrc_aslav_25_mag58_gwot: adfrc_aslav_25_mag58
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_25_mag58_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	class adfrc_aslav_pc_gwot: adfrc_aslav_pc
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_pc_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	class adfrc_aslav_pc_rws_gwot: adfrc_aslav_pc_rws
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_pc_rws_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	class adfrc_aslav_a_gwot: adfrc_aslav_a
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_a_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	class adfrc_aslav_a_unarmed_gwot: adfrc_aslav_a_unarmed
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_a_unarmed_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	class adfrc_aslav_s_gwot: adfrc_aslav_s
 	{
 		editorPreview = "\ADF_Wheeled\adfrc_aslav\adfrc_aslav_s_gwot.jpg";
 		faction="ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_Crewman";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_CavalryScout"};
 		author="Quiggs";
 	};
 	//// BACKWARDS COMPATIBILITY --- THIS IS FOR THE OLD ASLAV25 CLASSNAME TO CONTINUE WORKING ////

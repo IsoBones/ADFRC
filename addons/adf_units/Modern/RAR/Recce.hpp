@@ -196,7 +196,7 @@
 		attendant=1;
 		camouflage=1.6;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack = "ADFRC_BP_TacBag_AMCU_1";
+		backpack = "adfrc_ada85l_amcu";
 		weapons[]={
 			"ADFRC_Preset_EF88_Camo_Spectr_Squad",
 			"ADFRC_WP_F9_SWS",
@@ -283,7 +283,7 @@
 		role="MachineGunner";
 		cost=220000;
 		//threat[]={0.80000001,0.1,0.1}; <---For us to tweak the threat it poses to other units https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#threat 
-		backpack = "ADFRC_BP_Assault_AMCU_1";
+		backpack = "adfrc_mr3day_amcu";
 		weapons[]={
 			"ADFRC_Minimi_PRESET_Spectr_Squad",
 			"ADFRC_WP_F9_SWS",

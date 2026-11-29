@@ -5771,6 +5771,8 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Air\adfrc_chinook\preview\ADFRC_chinook_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_HeliPilot";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_HeliPilot"};
 		author="$STR_ADF_AUTHOR";
 		displayname="CH-47D Chinook";
 		hiddenSelections[]=
@@ -5853,6 +5855,8 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Air\adfrc_chinook\preview\ADFRC_chinook_VIV_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_HeliPilot";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_HeliPilot"};
 		displayname="CH-47D Chinook (Cargo)";
 		author="$STR_ADF_AUTHOR";
 		hiddenSelections[]=

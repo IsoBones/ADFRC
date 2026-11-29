@@ -6488,6 +6488,8 @@ class CfgVehicles
 		editorPreview = "\ADF_Air\adfrc_blackhawk\preview\ADFRC_blackhawk_GWOT.jpg";
 		adfrc_randomTailNumber = 1;
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_HeliPilot";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_HeliPilot"};
 		displayName="S70A9 Blackhawk";
 		textureList[] = {classic,1};
 		weapons[]=
@@ -6590,6 +6592,8 @@ class CfgVehicles
 		editorPreview = "\ADF_Air\adfrc_blackhawk\preview\ADFRC_blackhawk_cargo_GWOT.jpg";
 		adfrc_randomTailNumber = 1;
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_HeliPilot";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_HeliPilot"};
 		displayName="S70A9 Blackhawk (Cargo)";
 		textureList[] = {classic,1};
 		weapons[]=
@@ -6692,6 +6696,8 @@ class CfgVehicles
 		editorPreview = "\ADF_Air\adfrc_blackhawk\preview\ADFRC_blackhawk_mag58_GWOT.jpg";
 		adfrc_randomTailNumber = 1;
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_HeliPilot";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_HeliPilot"};
 		displayName="S70A9 Blackhawk Mag58";
 		textureList[] = {classic,1};
 		weapons[]=
@@ -6785,6 +6791,8 @@ class CfgVehicles
 	{
 		editorPreview = "\ADF_Air\adfrc_blackhawk\preview\ADFRC_blackhawk_esss_GWOT.jpg";
 		faction = "ADFRC_F_GWOT";
+		crew="ADFRC_GW_DPDU_Soldier_HeliPilot";
+		typicalCargo[]={"ADFRC_GW_DPDU_Soldier_HeliPilot"};
 		displayName="S70A9 Blackhawk (Fuel)";
 		fuelCapacity=5000;
 		transportFuel = 1e+12;
