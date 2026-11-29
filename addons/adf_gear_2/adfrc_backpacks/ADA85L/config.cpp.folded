@@ -1,0 +1,41 @@
+class CfgPatches
+{
+	class adfrc_ada85l
+	{
+		name = "adfrc_ada85l";
+		author = "$STR_ADF_AUTHOR";
+		requiredAddons[] = {"A3_Data_F_Mod_Loadorder","ADF_Core"};
+		units[] = {"adfrc_ada85l_amcu","adfrc_ada85l_amcu_dark","adfrc_ada85l_amcu_light","adfrc_ada85l_amcu_worn"};
+		weapons[] = {};
+	};
+};
+class CfgVehicles
+{
+	class B_Carryall_Base;
+	class adfrc_ada85l_amcu: B_Carryall_Base
+	{
+		scope = 2;
+		scopeArsenal = 2;
+		author = "$STR_ADF_AUTHOR";
+		displayName = "ADA 85L Assault Pack [AMCU]";
+		picture = "\ADF_Gear_2\adfrc_ada85l\ui\adfrc_ada85l_amcu_ca.paa";
+		model = "\ADF_Gear_2\adfrc_ada85l\ada85l.p3d";
+		hiddenSelections[] = {"camo"};
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_ada85l\data\ada85l_amcu_co.paa"};
+	};
+	class adfrc_ada85l_amcu_dark: adfrc_ada85l_amcu
+	{
+		displayName = "ADA 85L Assault Pack [AMCU Dark]";
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_ada85l\data\ada85l_amcu_dark_co.paa"};
+	};
+	class adfrc_ada85l_amcu_light: adfrc_ada85l_amcu
+	{
+		displayName = "ADA 85L Assault Pack [AMCU Light]";
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_ada85l\data\ada85l_amcu_light_co.paa"};
+	};
+	class adfrc_ada85l_amcu_worn: adfrc_ada85l_amcu
+	{
+		displayName = "ADA 85L Assault Pack [AMCU Worn]";
+		hiddenSelectionsTextures[] = {"\ADF_Gear_2\adfrc_ada85l\data\ada85l_amcu_worn_co.paa"};
+	};
+};
