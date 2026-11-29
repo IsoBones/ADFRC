@@ -16,4 +16,4 @@ class CfgMovesBasic
 		Commander_APC_Wheeled_04_in = Commander_APC_Wheeled_04_in;
 		Commander_APC_Wheeled_04_out = Commander_APC_Wheeled_04_out;
 	};
-};
+};

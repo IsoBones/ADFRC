@@ -8,7 +8,7 @@ class CfgPatches
 		author = "$STR_ADF_AUTHOR";
 		requiredAddons[] = {"A3_Data_F_AoW_Loadorder","A3_Data_F_Mod_Loadorder","ADF_Core"};
 		units[] = {};
-		weapons[] = {"ADFRC_carrierLite_dpcu","ADFRC_plateCarrier_dpcu","ADFRC_tacticalVest_dpcu","ADFRC_carrierlite_dpdu","ADFRC_tacticalvest_dpdu","ADFRC_TBAS_T2_Medic","ADFRC_TBAS_T2_TL","ADFRC_TBAS_T2_LMG","ADFRC_TBAS_T2_Rifleman_Pistol","ADFRC_TBAS_T2_DMR","ADFRC_TBAS_T2_Eng","ADFRC_TBAS_T2_Gren","ADFRC_TBAS_T2_Scout","ADFRC_TBAS_T2_Rifleman","ADFRC_TBAS_T2_Rifleman_Light","ADFRC_TBAS_T2_Officer","ADFRC_TBAS_T2_SECO","ADFRC_TBAS_T5_CFA","ADFRC_TBAS_T5_TL","ADFRC_TBAS_T5_LMG","ADFRC_TBAS_T5_DMR","ADFRC_TBAS_T5_Eng","ADFRC_TBAS_T5_Gren","ADFRC_TBAS_T5_Breacher","ADFRC_TBAS_T5_Operator","ADFRC_TBAS_T5_Commando_CQB","ADFRC_TBAS_T5_PatrolCom","ADFRC_TBAS_T5_TAG","ADFRC_TBAS_T5_TAG_TL","ADFRC_TBAS_T5_TAG_CFA","ADFRC_TBAS_T5_TAG_Breacher","ADFRC_JPC_CFA","ADFRC_JPC_TL","ADFRC_JPC_LMG","ADFRC_JPC_DMR","ADFRC_JPC_Eng","ADFRC_JPC_Gren","ADFRC_JPC_Breacher","ADFRC_JPC_Operator","ADFRC_JPC_Commando_CQB","ADFRC_JPC_PatrolCom","ADFRC_JPC_TAG","ADFRC_JPC_TAG_TL","ADFRC_JPC_TAG_CFA","ADFRC_JPC_TAG_Breacher","ADFRC_PilotVest","ADFRC_Peacekeeper_Mk5_MC","ADFRC_Peacekeeper_Mk5_Tan","ADFRC_Peacekeeper_Mk5_AMCU","ADFRC_Peacekeeper_Mk5_MC_NoFlaps","ADFRC_Peacekeeper_Mk5_Tan_NoFlaps"};
+		weapons[] = {"ADFRC_carrierLite_dpcu","ADFRC_plateCarrier_dpcu","ADFRC_tacticalVest_dpcu","ADFRC_carrierlite_dpdu","ADFRC_tacticalvest_dpdu","ADFRC_TBAS_T2_Medic","ADFRC_TBAS_T2_TL","ADFRC_TBAS_T2_LMG","ADFRC_TBAS_T2_Rifleman_Pistol","ADFRC_TBAS_T2_DMR","ADFRC_TBAS_T2_Eng","ADFRC_TBAS_T2_Gren","ADFRC_TBAS_T2_Scout","ADFRC_TBAS_T2_Rifleman","ADFRC_TBAS_T2_Rifleman_Light","ADFRC_TBAS_T2_Officer","ADFRC_TBAS_T2_SECO","ADFRC_TBAS_T5_CFA","ADFRC_TBAS_T5_TL","ADFRC_TBAS_T5_LMG","ADFRC_TBAS_T5_DMR","ADFRC_TBAS_T5_Eng","ADFRC_TBAS_T5_Gren","ADFRC_TBAS_T5_Breacher","ADFRC_TBAS_T5_Operator","ADFRC_TBAS_T5_Commando_CQB","ADFRC_TBAS_T5_PatrolCom","ADFRC_TBAS_T5_TAG","ADFRC_TBAS_T5_TAG_TL","ADFRC_TBAS_T5_TAG_CFA","ADFRC_TBAS_T5_TAG_Breacher","ADFRC_JPC_CFA","ADFRC_JPC_TL","ADFRC_JPC_LMG","ADFRC_JPC_DMR","ADFRC_JPC_Eng","ADFRC_JPC_Gren","ADFRC_JPC_Breacher","ADFRC_JPC_Operator","ADFRC_JPC_Commando_CQB","ADFRC_JPC_PatrolCom","ADFRC_JPC_TAG","ADFRC_JPC_TAG_TL","ADFRC_JPC_TAG_CFA","ADFRC_JPC_TAG_Breacher","ADFRC_PilotVest","ADFRC_Peacekeeper_Mk5_MC","ADFRC_Peacekeeper_Mk5_Tan","ADFRC_Peacekeeper_Mk5_AMCU","ADFRC_Peacekeeper_Mk5_MC_NoFlaps","ADFRC_Peacekeeper_Mk5_Tan_NoFlaps","ADFRC_LV_MBAV_MC","ADFRC_LV_MBAV_Tan","ADFRC_CPC_AMCU","ADFRC_CPC_MC","ADFRC_SPC_AMCU","ADFRC_SPC_MC","ADFRC_FCPC_AMCU","ADFRC_FCPC_MC","ADFRC_Slickster_AMCU","ADFRC_Slickster_MC","ADFRC_CPC_Tan","ADFRC_SPC_Tan","ADFRC_FCPC_Tan","ADFRC_Slickster_Tan","ADFRC_LV_MBAV_AMCU","ADFRC_JayJay_AMCU","ADFRC_JayJay_MC","ADFRC_JayJay_OD","ADFRC_TBAS_T2_Rifleman_Heavy","ADFRC_LV119_AMCU","ADFRC_LV119_MC","ADFRC_LV119_Tan","ADFRC_Mayflower_AMCU","ADFRC_Mayflower_MC","ADFRC_Mayflower_Tan","ADFRC_MMACR_AMCU","ADFRC_MMACR_MC","ADFRC_MMACR_Tan","ADFRC_PASGT_DPCU","ADFRC_PASGT_M81","ADFRC_PASGT_DBDU","ADFRC_PASGT_DCU"};
 	};
 };
 class CfgVehicles
@@ -79,7 +79,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Medic";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_MED_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_medic_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Medic.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -125,7 +125,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Team Leader";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_TL_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_tl_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_TL.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -171,7 +171,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Machine Gunner";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_MG_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_lmg_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_MG.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -263,7 +263,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - DMR";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_DMR_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_dmr_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_DMR.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -309,7 +309,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Engineer";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_ENG_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_eng_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Engineer.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -355,7 +355,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Grenadier";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_GRN_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_gren_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Gren.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -401,7 +401,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Scout";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_SCT_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_scout_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Scout.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -493,7 +493,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Rifleman (Light)";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_RFL_L_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_rifleman_light_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Rifleman_Light.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -539,7 +539,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Officer";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_OFR_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_officer_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Officer.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -585,7 +585,7 @@ class cfgWeapons
 		weaponPoolAvailable = 1;
 		allowedSlots[] = {901};
 		displayName = "TBAS T2 - Section Commander";
-		picture = "\ADF_Gear_2\adfrc_vests\data\icons\icon_TBAS_T2_SCO_ca.paa";
+		picture = "\ADF_Gear_2\adfrc_vests\data\icons\adfrc_tbas_t2_seco_ca.paa";
 		model = "\ADF_Gear_2\adfrc_vests\TBAS_T2\tbas_T2_Seco.p3d";
 		hiddenSelections[] = {};
 		hiddenSelectionsTextures[] = {};
@@ -2115,4 +2115,15 @@ class cfgWeapons
 	{
 		scope=1;
 	};
+
+	#include "LV_MBAV\LV_MBAV.hpp"
+	#include "CPC\CPC.hpp"
+	#include "SPC\SPC.hpp"
+	#include "FCPC\FCPC.hpp"
+	#include "Slickster\Slickster.hpp"
+	#include "JayJay\JayJay.hpp"
+	#include "LV119\LV119.hpp"
+	#include "Mayflower\Mayflower.hpp"
+	#include "MMACR\MMACR.hpp"
+	#include "PASGT\PASGT.hpp"
 };

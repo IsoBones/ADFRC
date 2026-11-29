@@ -25,7 +25,7 @@ class cfgWeapons
 		scopeArsenal = 2;
 		displayName = "Dive Rebreather";
 		allowedSlots[] = {901};
-		picture = "";
+		picture = "\adf_gear\adfrc_diving\icons\adfrc_rebreather_ca.paa";
 		model = "ADF_Gear\adfrc_diving\rebreather.p3d";
 		hiddenUnderwaterSelections[] = {"Camo2","Camo3"};
 		shownUnderwaterSelections[] = {"Camo1"};
@@ -74,7 +74,7 @@ class cfgWeapons
 		scopeArsenal = 2;
 		scopeCurator = 2;
 		displayName = "Drysuit [Grey]";
-		picture = "";
+		picture = "\adf_gear\adfrc_diving\icons\adfrc_drysuit_gry_ca.paa";
 		model = "\A3\Characters_F\Common\Suitpacks\suitpack_blufor_diver";
 		hiddenSelections[] = {"Camo2"};
 		hiddenSelectionsTextures[] = {"ADF_Gear\adfrc_diving\data\drysuit_mas_co.paa"};
@@ -99,7 +99,7 @@ class cfgWeapons
 		scopeArsenal = 2;
 		scopeCurator = 2;
 		displayName = "Drysuit [Black]";
-		picture = "";
+		picture = "\adf_gear\adfrc_diving\icons\adfrc_drysuit_blk_ca.paa";
 		model = "\A3\Characters_F\Common\Suitpacks\suitpack_blufor_diver";
 		hiddenSelections[] = {"Camo2"};
 		hiddenSelectionsTextures[] = {"ADF_Gear\adfrc_diving\data\sp_hero_ghost_udt_rubber_drysuitv2_co.paa"};
@@ -157,7 +157,7 @@ class CfgGlasses
 	{
 		displayname = "Diving Goggles";
 		model = "ADF_Gear\adfrc_diving\diving_goggles.p3d";
-		picture = "";
+		picture = "\adf_gear\adfrc_diving\icons\adfrc_dive_ggl_ca.paa";
 		hiddenSelections[] = {""};
 		hiddenSelectionsTextures[] = {""};
 		mass = 4;

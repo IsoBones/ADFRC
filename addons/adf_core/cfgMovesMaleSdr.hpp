@@ -190,4 +190,4 @@ class CfgMovesMaleSdr: CfgMovesBasic
 			connectTo[] = {Unconscious,0.1};
 		};
 	};
-};
+};

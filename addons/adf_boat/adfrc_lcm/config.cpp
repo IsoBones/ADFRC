@@ -217,7 +217,7 @@ class CfgVehicles
 				armor = 0.2;
 				material = 50;
 				name = "karoserie";
-				visual = "zbytek";
+				visual = "";
 				passThrough = 1;
 				explosionShielding = 2;
 			};
@@ -399,10 +399,16 @@ class CfgVehicles
 		{
 			libTextDesc = "$STR_A3_CfgVehicles_Boat_Armed_01_Base_Library0";
 		};
+		// Damaged / destroyed: mat[] is {normal, damaged, destroyed}; destroyed reuses the damaged look (the death script adds the fire/smoke)
 		class Damage
 		{
 			tex[] = {};
-			mat[] = {"A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_ext.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_ext_damage.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_ext_destruct.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_int.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_int_damage.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_int_destruct.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_ctrls.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_ctrls_damage.rvmat","A3\boat_F\Boat_Armed_01\data\Boat_Armed_01_ctrls_destruct.rvmat","A3\Static_F_Gamma\data\staticturret_01.rvmat","A3\Static_F_Gamma\data\StaticTurret_01_damage.rvmat","A3\Static_F_Gamma\data\StaticTurret_01_destruct.rvmat","A3\Static_F_Gamma\data\staticturret_02.rvmat","A3\Static_F_Gamma\data\StaticTurret_02_damage.rvmat","A3\Static_F_Gamma\data\StaticTurret_02_destruct.rvmat","a3\boat_f\Boat_Armed_01\data\Minigun.rvmat","A3\boat_f\Boat_Armed_01\data\Minigun_damage.rvmat","A3\boat_f\Boat_Armed_01\data\Minigun_destruct.rvmat","a3\boat_f\Boat_Armed_01\data\Minigun_Boat_Armed_01_add.rvmat","A3\boat_f\Boat_Armed_01\data\Minigun_Boat_Armed_01_add_damage.rvmat","A3\boat_f\Boat_Armed_01\data\Minigun_Boat_Armed_01_add_destruct.rvmat","a3\Data_F\Vehicles\Turret.rvmat","A3\Data_F\Vehicles\Turret_damage.rvmat","A3\Data_F\Vehicles\Turret_destruct.rvmat"};
+			mat[] =
+			{
+				"ADF_Boat\adfrc_lcm\data\textures\lcm1e_Material.rvmat","ADF_Boat\adfrc_lcm\data\textures\lcm1e_Material_damage.rvmat","ADF_Boat\adfrc_lcm\data\textures\lcm1e_Material_damage.rvmat",
+				"a3\data_f\glass_veh.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
+				"a3\data_f\glass_veh_int.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat"
+			};
 		};
 		class Reflectors
 		{

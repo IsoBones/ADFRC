@@ -195,6 +195,25 @@ class CfgVehicles
 	{
 		author = "ADFRC";
 		model = "\ADF_Boat\adfrc_fremantle\adfrc_fremantle.p3d";
+		// Damaged / destroyed: mat[] is {normal, damaged, destroyed}; destroyed reuses the damaged look (the death script adds the fire/smoke)
+		class Damage
+		{
+			tex[] = {};
+			mat[] =
+			{
+				"ADF_Boat\adfrc_fremantle\data\fremantle_hull.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_hull_damage.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_hull_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\fremantle_super.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_super_damage.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_super_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\fremantle_deck.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_deck_damage.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_deck_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\fremantle_interior.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_interior_damage.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_interior_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\fremantle_interior_light.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_interior_light_damage.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_interior_light_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\fremantle_bofors.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_bofors_damage.rvmat","ADF_Boat\adfrc_fremantle\data\fremantle_bofors_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\m2\m2.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\m2\m2_stojan.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_stojan_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_stojan_damage.rvmat",
+				"a3\data_f\glass_veh.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
+				"a3\data_f\default.rvmat","a3\data_f\default.rvmat","a3\data_f\default.rvmat"
+			};
+		};
 		mapSize = 42;
 		class SpeechVariants
 		{
