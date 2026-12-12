@@ -126,6 +126,28 @@ class CfgVehicles
 		cargoGetInAction[] = {"GetInLow"};
 		cargoGetOutAction[] = {"GetOutLow"};
 		getInRadius = 10;
+		class UserActions
+		{
+			// Collision lights (the nav lights are MarkerLights): same wording and engine actions as BI's built-in entry,
+			// which the engine doesn't offer on this vessel by itself
+			class ADFRC_CollisionLightOn
+			{
+				displayName = "Collision Lights On";
+				position = "osavolantzac";
+				radius = 5;
+				priority = 1;
+				onlyForPlayer = 1;
+				showWindow = 0;
+				condition = "driver this == player && {!isCollisionLightOn this}";
+				statement = "player action ['CollisionLightOn', this]";
+			};
+			class ADFRC_CollisionLightOff: ADFRC_CollisionLightOn
+			{
+				displayName = "Collision Lights Off";
+				condition = "driver this == player && {isCollisionLightOn this}";
+				statement = "player action ['CollisionLightOff', this]";
+			};
+		};
 		class Turrets {};
 		class ViewPilot: ViewPilot
 		{
