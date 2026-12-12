@@ -410,6 +410,39 @@ class CfgVehicles
 				"a3\data_f\glass_veh_int.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat"
 			};
 		};
+		// Navigation lights on the wheelhouse roof (memory points already in the model); same settings as the RHIB
+		class MarkerLights
+		{
+			class light_side_p
+			{
+				name = "positionlight_red_1_pos";
+				color[] = {0.8,0.0,0.0};
+				ambient[] = {0.08,0.0,0.0};
+				intensity = 75;
+				drawLight = 1;
+				drawLightSize = 0.15;
+				drawLightCenterSize = 0.04;
+				activeLight = 0;
+				blinking = 0;
+				dayLight = 0;
+				useFlare = 0;
+				class Attenuation
+				{
+					start = 0;
+					constant = 0;
+					linear = 25;
+					quadratic = 50;
+					hardLimitStart = 0.75;
+					hardLimitEnd = 1;
+				};
+			};
+			class light_side_s: light_side_p
+			{
+				name = "positionlight_green_1_pos";
+				color[] = {0.0,0.8,0.0};
+				ambient[] = {0.0,0.08,0.0};
+			};
+		};
 		class Reflectors
 		{
 			class Left
