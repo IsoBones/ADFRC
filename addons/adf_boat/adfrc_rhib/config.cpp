@@ -196,7 +196,7 @@ class CfgVehicles
 		overSpeedBrakeCoef = 0.5;
 		thrustDelay = 0.5;
 		enginePower = 190;
-		engineShiftY = 1.25;
+		engineShiftY = -0.4;		// thrust at the engine/jet height (engine effects y -0.45, CoM y -0.05); the Apex RHIB 1.25 sat well above our CoM
 		waterLeakiness = 0.1;
 		waterResistance = 3;
 		waterResistanceCoef = 0.002;
