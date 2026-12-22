@@ -43,8 +43,8 @@ GitHub Desktop handles LFS automatically, no extra setup needed beyond having gi
 
 ```bash
 # Fork, then:
-git clone https://github.com/<you>/ADFrecut.git
-cd ADFrecut
+git clone https://github.com/<you>/ADFRC.git
+cd ADFRC
 git checkout -b feature/your-thing    # or fix/your-thing
 ```
 
@@ -101,7 +101,7 @@ Currently maintainer-only via Mikero's PboProject. HEMTT migration is on the roa
 ## Where to ask questions
 
 - **Quick questions / general chat:** [Discord](https://discord.gg/sNKr7fwHUr)
-- **Bug reports / feature requests:** [GitHub Issues](https://github.com/IsoBones/ADFrecut/issues)
+- **Bug reports / feature requests:** [GitHub Issues](https://github.com/IsoBones/ADFRC/issues)
 - **Security issues:** see [SECURITY.md](SECURITY.md) — don't post these in public
 
 ---
