@@ -44,3 +44,14 @@
     [2, 20, 8, 0],
     true
 ] call CBA_fnc_addSetting;
+
+// ===== Javelin =====
+
+[
+    "ADFRC_javelin_spentTubeTime",
+    "SLIDER",
+    ["Javelin spent tube time", "Seconds a fired Javelin's empty tube stays on the ground. 0 keeps it for the whole mission."],
+    "ADF Re-Cut",
+    [0, 1800, 300, 0],
+    true
+] call CBA_fnc_addSetting;
