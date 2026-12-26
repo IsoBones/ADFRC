@@ -185,6 +185,7 @@ class CfgVehicles
 			mat[] =
 			{
 				"ADF_Boat\adfrc_rhib\data\rhib.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\rhib_parts.rvmat","ADF_Boat\adfrc_rhib\data\rhib_parts_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_parts_damage.rvmat",
 				"ADF_Boat\adfrc_rhib\data\rhib_dash.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_damage.rvmat",
 				"ADF_Boat\adfrc_rhib\data\lode_skla.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat"
 			};
@@ -222,14 +223,14 @@ class CfgVehicles
 		memoryPointsLeftWaterEffect = "waterEffectL";
 		memoryPointsRightWaterEffect = "waterEffectR";
 		engineEffectSpeed = 2;
-		leftEngineEffect = "LEngEffectsSmall";
-		rightEngineEffect = "REngEffectsSmall";
+		leftEngineEffect = "adfrc_LEngEffectsSmall";
+		rightEngineEffect = "adfrc_REngEffectsSmall";
 		waterEffectSpeed = 2;
-		leftWaterEffect = "LWaterEffects";
-		rightWaterEffect = "RWaterEffects";
+		leftWaterEffect = "adfrc_LWaterEffects";
+		rightWaterEffect = "adfrc_RWaterEffects";
 		waterFastEffectSpeed = 18;
-		leftFastWaterEffect = "LFastWaterEffects";
-		rightFastWaterEffect = "RFastWaterEffects";
+		leftFastWaterEffect = "adfrc_rhib_LFastWaterEffects";
+		rightFastWaterEffect = "adfrc_rhib_RFastWaterEffects";
 
 		soundEngineOnInt[] = {"a3\Sounds_F\vehicles\boat\Boat_Armed_01\Boat_Armed_01-ext-start-02",0.56234133,1};
 		soundEngineOnExt[] = {"a3\Sounds_F\vehicles\boat\Boat_Armed_01\Boat_Armed_01-ext-start-02",0.56234133,1,200};

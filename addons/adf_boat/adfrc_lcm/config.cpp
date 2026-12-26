@@ -324,8 +324,10 @@ class CfgVehicles
 				effect = "";
 			};
 		};
-		leftFastWaterEffect = "LFastWaterEffects";
-		rightFastWaterEffect = "RFastWaterEffects";
+		leftWaterEffect = "adfrc_LWaterEffects";
+		rightWaterEffect = "adfrc_RWaterEffects";
+		leftFastWaterEffect = "adfrc_LWaterEffects";
+		rightFastWaterEffect = "adfrc_RWaterEffects";
 		waterEffectSpeed = 3;
 		engineEffectSpeed = 3;
 		waterFastEffectSpeed = 20;

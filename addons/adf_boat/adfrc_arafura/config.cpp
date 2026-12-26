@@ -336,13 +336,14 @@ class CfgVehicles
 			{
 				"ADF_Boat\adfrc_arafura\data\arafura_hull.rvmat","ADF_Boat\adfrc_arafura\data\arafura_hull_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_hull_damage.rvmat",
 				"ADF_Boat\adfrc_arafura\data\arafura_super.rvmat","ADF_Boat\adfrc_arafura\data\arafura_super_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_super_damage.rvmat",
+				"ADF_Boat\adfrc_arafura\data\arafura_deck.rvmat","ADF_Boat\adfrc_arafura\data\arafura_deck_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_deck_damage.rvmat",
 				"ADF_Boat\adfrc_arafura\data\arafura_detail.rvmat","ADF_Boat\adfrc_arafura\data\arafura_detail_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_detail_damage.rvmat",
 				"ADF_Boat\adfrc_arafura\data\arafura_bridge.rvmat","ADF_Boat\adfrc_arafura\data\arafura_bridge_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_bridge_damage.rvmat",
 				"ADF_Boat\adfrc_arafura\data\arafura_int.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_damage.rvmat",
 				"ADF_Boat\adfrc_arafura\data\arafura_typhoon.rvmat","ADF_Boat\adfrc_arafura\data\arafura_typhoon_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_typhoon_damage.rvmat",
-				"ADF_Boat\adfrc_arafura\data\arafura_gun40.rvmat","ADF_Boat\adfrc_arafura\data\arafura_gun40_damage.rvmat","ADF_Boat\adfrc_arafura\data\arafura_gun40_damage.rvmat",
-				"ADF_Boat\adfrc_arafura\data\rhib\rhib.rvmat","ADF_Boat\adfrc_arafura\data\rhib\rhib_damage.rvmat","ADF_Boat\adfrc_arafura\data\rhib\rhib_damage.rvmat",
-				"ADF_Boat\adfrc_arafura\data\rhib\lode_skla.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\rhib.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\rhib_parts.rvmat","ADF_Boat\adfrc_rhib\data\rhib_parts_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_parts_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\lode_skla.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
 				"ADF_Boat\adfrc_arafura\data\arafura_int_screen.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_screen.rvmat","ADF_Boat\adfrc_arafura\data\arafura_int_screen.rvmat",
 				"ADF_Boat\adfrc_fremantle\data\m2\m2.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat",
 				"ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat",
@@ -713,13 +714,16 @@ class CfgVehicles
 				direction = "exhaust_03_dir";
 			};
 		};
-		leftEngineEffect = "LEngEffectsSmall";
-		rightEngineEffect = "REngEffectsSmall";
+		leftEngineEffect = "adfrc_arafura_LEngEffects";
+		rightEngineEffect = "adfrc_arafura_REngEffects";
 		memoryPointsLeftWaterEffect = "waterEffectL";
 		memoryPointsRightWaterEffect = "waterEffectR";
+		leftWaterEffect = "adfrc_LWaterEffects";
+		rightWaterEffect = "adfrc_RWaterEffects";
 		leftFastWaterEffect = "LFastWaterEffects";
 		rightFastWaterEffect = "RFastWaterEffects";
 		waterEffectSpeed = 3;
+		waterFastEffectSpeed = 18;
 		engineEffectSpeed = 3;
 		weapons[] = {"adfrc_arafura_horn"};      // driver
 		magazines[] = {};
