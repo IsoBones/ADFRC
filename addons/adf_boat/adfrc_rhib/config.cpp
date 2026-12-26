@@ -223,14 +223,14 @@ class CfgVehicles
 		memoryPointsLeftWaterEffect = "waterEffectL";
 		memoryPointsRightWaterEffect = "waterEffectR";
 		engineEffectSpeed = 2;
-		leftEngineEffect = "LEngEffectsSmall";
-		rightEngineEffect = "REngEffectsSmall";
+		leftEngineEffect = "adfrc_LEngEffectsSmall";
+		rightEngineEffect = "adfrc_REngEffectsSmall";
 		waterEffectSpeed = 2;
-		leftWaterEffect = "LWaterEffects";
-		rightWaterEffect = "RWaterEffects";
+		leftWaterEffect = "adfrc_LWaterEffects";
+		rightWaterEffect = "adfrc_RWaterEffects";
 		waterFastEffectSpeed = 18;
-		leftFastWaterEffect = "LFastWaterEffects";
-		rightFastWaterEffect = "RFastWaterEffects";
+		leftFastWaterEffect = "adfrc_rhib_LFastWaterEffects";
+		rightFastWaterEffect = "adfrc_rhib_RFastWaterEffects";
 
 		soundEngineOnInt[] = {"a3\Sounds_F\vehicles\boat\Boat_Armed_01\Boat_Armed_01-ext-start-02",0.56234133,1};
 		soundEngineOnExt[] = {"a3\Sounds_F\vehicles\boat\Boat_Armed_01\Boat_Armed_01-ext-start-02",0.56234133,1,200};

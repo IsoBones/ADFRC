@@ -714,13 +714,16 @@ class CfgVehicles
 				direction = "exhaust_03_dir";
 			};
 		};
-		leftEngineEffect = "LEngEffectsSmall";
-		rightEngineEffect = "REngEffectsSmall";
+		leftEngineEffect = "adfrc_arafura_LEngEffects";
+		rightEngineEffect = "adfrc_arafura_REngEffects";
 		memoryPointsLeftWaterEffect = "waterEffectL";
 		memoryPointsRightWaterEffect = "waterEffectR";
+		leftWaterEffect = "adfrc_LWaterEffects";
+		rightWaterEffect = "adfrc_RWaterEffects";
 		leftFastWaterEffect = "LFastWaterEffects";
 		rightFastWaterEffect = "RFastWaterEffects";
 		waterEffectSpeed = 3;
+		waterFastEffectSpeed = 18;
 		engineEffectSpeed = 3;
 		weapons[] = {"adfrc_arafura_horn"};      // driver
 		magazines[] = {};

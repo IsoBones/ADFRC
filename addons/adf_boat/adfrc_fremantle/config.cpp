@@ -536,8 +536,10 @@ class CfgVehicles
 				direction = "exhaust_02_dir";
 			};
 		};
-		leftEngineEffect = "LEngEffectsSmall";
-		rightEngineEffect = "REngEffectsSmall";
+		leftEngineEffect = "adfrc_fremantle_LEngEffects";
+		rightEngineEffect = "adfrc_fremantle_REngEffects";
+		leftWaterEffect = "adfrc_LWaterEffects";
+		rightWaterEffect = "adfrc_RWaterEffects";
 		leftFastWaterEffect = "LFastWaterEffects";
 		rightFastWaterEffect = "RFastWaterEffects";
 		waterEffectSpeed = 3;
