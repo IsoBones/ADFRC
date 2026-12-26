@@ -1,10 +1,3 @@
-////////////////////////////////////////////////////////////////////
-//DeRap: water\Data\lode_skla.rvmat
-//Produced from mikero's Dos Tools Dll version 6.44
-//'now' is Mon Jan 14 14:40:36 2019 : 'file' last modified on Tue Apr 14 11:16:50 2009
-//http://dev-heaven.net/projects/list_files/mikero-pbodll
-////////////////////////////////////////////////////////////////////
-
 #define _ARMA_
 
 ambient[] = {1.0,1.0,1.0,1.0};

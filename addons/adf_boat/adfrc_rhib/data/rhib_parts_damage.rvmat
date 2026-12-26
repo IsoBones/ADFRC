@@ -64,7 +64,7 @@ class Stage4
 };
 class Stage5
 {
-	texture = "adf_boat\adfrc_arafura\data\rhib\rhib_smdi.paa";
+	texture = "ADF_Boat\adfrc_rhib\data\rhib_parts_smdi.paa";
 	uvSource = "tex";
 	class uvTransform
 	{

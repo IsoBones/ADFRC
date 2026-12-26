@@ -185,6 +185,7 @@ class CfgVehicles
 			mat[] =
 			{
 				"ADF_Boat\adfrc_rhib\data\rhib.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_damage.rvmat",
+				"ADF_Boat\adfrc_rhib\data\rhib_parts.rvmat","ADF_Boat\adfrc_rhib\data\rhib_parts_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_parts_damage.rvmat",
 				"ADF_Boat\adfrc_rhib\data\rhib_dash.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_damage.rvmat","ADF_Boat\adfrc_rhib\data\rhib_dash_damage.rvmat",
 				"ADF_Boat\adfrc_rhib\data\lode_skla.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat"
 			};

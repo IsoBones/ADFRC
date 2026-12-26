@@ -210,6 +210,7 @@ class CfgVehicles
 				"ADF_Boat\adfrc_fremantle\data\m2\m2.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_damage.rvmat",
 				"ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m1abrams_mg_mount_damage.rvmat",
 				"ADF_Boat\adfrc_fremantle\data\m2\m2_stojan.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_stojan_damage.rvmat","ADF_Boat\adfrc_fremantle\data\m2\m2_stojan_damage.rvmat",
+				"ADF_Boat\adfrc_fremantle\data\fremantle_lens.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
 				"a3\data_f\glass_veh.rvmat","a3\data_f\glass_veh_damage.rvmat","a3\data_f\glass_veh_damage.rvmat",
 				"a3\data_f\default.rvmat","a3\data_f\default.rvmat","a3\data_f\default.rvmat"
 			};
