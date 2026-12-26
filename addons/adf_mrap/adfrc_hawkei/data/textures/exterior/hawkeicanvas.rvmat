@@ -6,17 +6,17 @@ class StageTI
 
 };
 
-ambient[] = {1.0,1.0,1.0,1.0};
+ambient[] = {0.8,0.8,0.8,1.0};
 
-diffuse[] = {1.0,1.0,1.0,1.0};
+diffuse[] = {0.8,0.8,0.8,1.0};
 
 forcedDiffuse[] = {0.0,0.0,0.0,1.0};
 
 emmisive[] = {0.0,0.0,0.0,0.0};
 
-specular[] = {0.1,0.1,0.1,1.0};
+specular[] = {0.2,0.2,0.2,1.0};
 
-specularPower = 80;
+specularPower = 40;
 
 PixelShaderID = "Super";
 
@@ -146,7 +146,7 @@ class Stage6
 
 {
 
-	texture = "#(ai,64,64,1)fresnel(2.2,0.4)";
+	texture = "#(ai,64,64,1)fresnel(1,0.7)";
 
 	uvSource = "tex";
 

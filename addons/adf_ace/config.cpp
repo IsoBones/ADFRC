@@ -28,7 +28,11 @@ class CfgPatches
 			"adfrc_chinook",
 			"adfrc_c130",
 			"adfrc_aslav",
-			"adfrc_bushmaster"
+			"adfrc_bushmaster",
+			"adfrc_cbrn",
+			"adfrc_javelin",
+			"ace_javelin",
+			"ace_missileguidance"
 		};
 		skipWhenMissingDependencies = 1;
 	};
@@ -37,6 +41,20 @@ class CfgPatches
 class CfgAmmo
 {
 	class GrenadeHand;
+	class M_Titan_AT;
+	class ACE_Javelin_FGM148: M_Titan_AT
+	{
+		class ace_missileguidance;
+	};
+
+	class adfrc_javelin_ammo_ace: ACE_Javelin_FGM148
+	{
+		model = "\ADF_Weapons2\adfrc_javelin\adfrc_javelin_missile_fly";
+		class ace_missileguidance: ace_missileguidance
+		{
+			enabled = 1;
+		};
+	};
 
 	// F1 frag grenade. ACE's GrenadeHand defaults are the M67; these are the F1's.
 	// ace_frag_enabled is not a config property (ACE never reads it), so it isn't set.
@@ -55,6 +73,12 @@ class CfgAmmo
 class CfgMagazines
 {
 	class CA_Magazine;
+	class Titan_AT;
+
+	class adfrc_javelin_mag: Titan_AT
+	{
+		ammo = "adfrc_javelin_ammo_ace";
+	};
 
 	// Belts that can be linked together (ACE reload / CSW).
 	class ADFRC_100Rnd_556_Belt: CA_Magazine
@@ -68,6 +92,22 @@ class CfgMagazines
 	class ADFRC_50Rnd_762_Belt: CA_Magazine
 	{
 		ACE_isBelt = 1;
+	};
+};
+
+class CfgWeapons
+{
+	class launch_Titan_short_base;
+
+	class adfrc_javelin: launch_Titan_short_base
+	{
+		ace_javelin_enabled = 1;
+		ace_overpressure_offset = 1.28;
+		weaponInfoType = "ACE_RscOptics_javelin";
+		modelOptics = "\z\ace\addons\javelin\data\reticle_titan.p3d";
+		canLock = 0;
+		lockingTargetSound[] = {"", 0, 1};
+		lockedTargetSound[] = {"", 0, 1};
 	};
 };
 
@@ -158,5 +198,19 @@ class CfgVehicles
 	class adfrc_bushmaster_base_F: Car_F
 	{
 		ace_cargo_space = 8;
+	};
+};
+
+class CfgGlasses
+{
+	class None;
+	// Same first person overlay and goggles values as the vanilla APR under ACE
+	class ADFRC_CBRN_Mask_test: None
+	{
+		ACE_Overlay = "a3\ui_f_enoch\data\objects\data\optics_apr_ca.paa";
+		ACE_OverlayCracked = "";
+		ACE_Overlay_Angle = 180;
+		ACE_Resistance = 2;
+		ACE_Protection = 1;
 	};
 };
