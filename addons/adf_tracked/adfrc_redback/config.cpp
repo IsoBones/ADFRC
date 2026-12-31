@@ -39,6 +39,17 @@ class CfgPatches
 	};
 };
 #include "c_ammo.hpp"
+class CfgFunctions
+{
+	class adfrc_redback
+	{
+		class Redback
+		{
+			file="\ADF_Tracked\adfrc_redback\functions";
+			class airburstFired {};
+		};
+	};
+};
 class Extended_FiredBIS_EventHandlers
 {
 	class adfrc_redback
@@ -46,6 +57,10 @@ class Extended_FiredBIS_EventHandlers
 		class adfrc_redback_spike
 		{
 			firedBIS="[_this select 0,_this select 6,'missile_move','MissileBase'] call BIS_fnc_missileLaunchPositionFix";
+		};
+		class adfrc_redback_airburst
+		{
+			firedBIS="_this call adfrc_redback_fnc_airburstFired";
 		};
 	};
 };
@@ -303,6 +318,114 @@ class CfgVehicles
 		editorSubcategory="EdSubcat_APCs";
 		scope=0;
 		transportSoldier=8;
+		// TFAR: vehicle long-range radio (ignored without TFAR)
+		tf_hasLRradio=1;
+		tf_RadioType="TFAR_rt1523g";
+		// Same inventory as the Boxer
+		class TransportMagazines
+		{
+			class _xx_30Rnd_65x39_caseless_mag
+			{
+				magazine = "30Rnd_65x39_caseless_mag";
+				count = 12;
+			};
+			class _xx_100Rnd_65x39_caseless_mag
+			{
+				magazine = "100Rnd_65x39_caseless_mag";
+				count = 6;
+			};
+			class _xx_HandGrenade
+			{
+				magazine = "HandGrenade";
+				count = 6;
+			};
+			class _xx_MiniGrenade
+			{
+				magazine = "MiniGrenade";
+				count = 6;
+			};
+			class _xx_1Rnd_HE_Grenade_shell
+			{
+				magazine = "1Rnd_HE_Grenade_shell";
+				count = 6;
+			};
+			class _xx_1Rnd_Smoke_Grenade_shell
+			{
+				magazine = "1Rnd_Smoke_Grenade_shell";
+				count = 3;
+			};
+			class _xx_1Rnd_SmokeGreen_Grenade_shell
+			{
+				magazine = "1Rnd_SmokeGreen_Grenade_shell";
+				count = 3;
+			};
+			class _xx_1Rnd_SmokeOrange_Grenade_shell
+			{
+				magazine = "1Rnd_SmokeOrange_Grenade_shell";
+				count = 3;
+			};
+			class _xx_1Rnd_SmokeBlue_Grenade_shell
+			{
+				magazine = "1Rnd_SmokeBlue_Grenade_shell";
+				count = 3;
+			};
+			class _xx_SmokeShell
+			{
+				magazine = "SmokeShell";
+				count = 8;
+			};
+			class _xx_SmokeShellGreen
+			{
+				magazine = "SmokeShellGreen";
+				count = 8;
+			};
+			class _xx_SmokeShellOrange
+			{
+				magazine = "SmokeShellOrange";
+				count = 8;
+			};
+			class _xx_SmokeShellBlue
+			{
+				magazine = "SmokeShellBlue";
+				count = 8;
+			};
+			class _xx_NLAW_F
+			{
+				magazine = "NLAW_F";
+				count = 5;
+			};
+			class _xx_Titan_AT
+			{
+				magazine = "Titan_AT";
+				count = 2;
+			};
+			class _xx_Titan_AP
+			{
+				magazine = "Titan_AP";
+				count = 2;
+			};
+			class _xx_Titan_AA
+			{
+				magazine = "Titan_AA";
+				count = 2;
+			};
+		};
+		class TransportItems
+		{
+			class _xx_FirstAidKit
+			{
+				name = "FirstAidKit";
+				count = 10;
+			};
+		};
+		class TransportWeapons
+		{
+			class _xx_arifle_MX_F
+			{
+				weapon = "arifle_MX_F";
+				count = 2;
+			};
+		};
 		getInAction="GetInLow";
 		getOutAction="GetOutLow";
 		cargoGetInAction[]=
@@ -384,6 +507,15 @@ class CfgVehicles
 		crewExplosionProtection=0.99949998;
 		damageResistance=0.0054700002;
 		crewVulnerable=0;
+		// ACE vehicle damage: same values as the ASLAV, otherwise the Mora's are inherited
+		ace_vehicle_damage_hullDetonationProb=0.2;
+		ace_vehicle_damage_turretDetonationProb=0.1;
+		ace_vehicle_damage_engineDetonationProb=0.2;
+		ace_vehicle_damage_hullFireProb=0.2;
+		ace_vehicle_damage_turretFireProb=0.1;
+		ace_vehicle_damage_engineFireProb=0.5;
+		ace_vehicle_damage_detonationDuringFireProb=0.2;
+		ace_vehicle_damage_canHaveFireRing=0;
 		model="\ADF_Tracked\adfrc_redback\adfrc_redback.p3d";
 		picture="\ADF_Tracked\adfrc_redback\data\ui\redback_picture_ca.paa";
 		icon="\A3\Armor_F_EPB\APC_Tracked_03\Data\UI\map_APC_Tracked_03_CA.paa";
@@ -392,13 +524,13 @@ class CfgVehicles
 		{
 			class HitHull: HitHull
 			{
-				armor=0.30000001;
+				armor=0.60000002;
 				material=-1;
 				armorComponent="hit_hull";
 				name="hit_hull_point";
 				visual="zbytek";
 				passThrough=1;
-				minimalHit=0.1;
+				minimalHit=0.2;
 				explosionShielding=0.2;
 				radius=0.34999999;
 			};
@@ -433,8 +565,8 @@ class CfgVehicles
 				name="hit_trackL_point";
 				visual="pas_L";
 				radius=0.2;
-				armor=-400;
-				minimalHit=0.090000004;
+				armor=-250;
+				minimalHit=0.1;
 				explosionShielding=0.80000001;
 				passThrough=0;
 			};
@@ -445,8 +577,8 @@ class CfgVehicles
 				name="hit_trackR_point";
 				visual="pas_P";
 				radius=0.2;
-				armor=-400;
-				minimalHit=0.090000004;
+				armor=-250;
+				minimalHit=0.1;
 				explosionShielding=0.80000001;
 				passThrough=0;
 			};
@@ -701,11 +833,11 @@ class CfgVehicles
 						gunnerOpticsEffect[]={};
 						isPersonTurret=1;
 						personTurretAction="vehicle_turnout_1";
-						minOutElev=-10;
-						maxOutElev=15;
+						minOutElev=-20;
+						maxOutElev=45;
 						initOutElev=0;
-						minOutTurn=-45;
-						maxOutTurn=90;
+						minOutTurn=-120;
+						maxOutTurn=120;
 						initOutTurn=0;
 						gunnerForceOptics=1;
 						usePip=2;
@@ -810,8 +942,9 @@ class CfgVehicles
 				animationSourceGun = "maingun";
 				gunBeg="Usti hlavne";
 				gunEnd="Konec hlavne";
-				gunnerAction="Gunner_APC_tracked_03_cannon_F_out";
-				gunnerInAction="Gunner_APC_tracked_03_cannon_F_in";
+				// Gunner seat in the model sits at the commander's height, so he uses the commander's poses
+				gunnerAction="Commander_APC_tracked_03_cannon_F_out";
+				gunnerInAction="Commander_APC_tracked_03_cannon_F_in";
 				gunnerGetInAction="GetInLow";
 				gunnerGetOutAction="GetOutLow";
 				weapons[]=
@@ -862,6 +995,15 @@ class CfgVehicles
 				viewGunnerShadowDiff=0.050000001;
 				startEngine=0;
 				inGunnerMayFire=1;
+				outGunnerMayFire=0;
+				isPersonTurret=1;
+				personTurretAction="vehicle_turnout_1";
+				minOutElev=-20;
+				maxOutElev=45;
+				initOutElev=0;
+				minOutTurn=-120;
+				maxOutTurn=120;
+				initOutTurn=0;
 				viewGunnerInExternal=1;
 				selectionFireAnim="zasleh2";
 				commanding=1;
