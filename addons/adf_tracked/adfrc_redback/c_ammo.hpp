@@ -88,10 +88,10 @@ class cfgAmmo
 	class ADFRC_redback_30mm_MP: B_30mm_MP_Tracer_Red
 	{
 		model = "\A3\Weapons_f\Data\bullettracer\tracer_red";
-		hit = 70;
-		indirectHit = 8;
-		indirectHitRange = 3;
-		explosive = 0.5;
+		hit = 32;
+		indirectHit = 13;
+		indirectHitRange = 5;
+		explosive = 0.8;
 		caliber = 4;
 		tracerScale = 2.25;
 		airLock = 1;
@@ -127,8 +127,8 @@ class cfgAmmo
 		hit=25;
 		simulationStep=9.9999997e-005;
 		explosive = 0.1;
-		triggerDistance=100;
-		triggerTime=0.1;
+		// Burst range is set per shot by adfrc_redback_fnc_airburstFired; this is only a backstop
+		triggerTime=20;
 		cartridge="";
 		airLock = 1;
 		canLock = 2;
@@ -526,7 +526,7 @@ class cfgWeapons
 	class ADFRC_redback_Mk44: autocannon_30mm_CTWS
 	{
 		muzzles[] = {"AP","HE","AB"};
-		magazines[] = {"ADFRC_redback_110RND_30mm_MP","ADFRC_redback_110mm_AP","ADFRC_110RND_30mm_AB"};
+		magazines[] = {"ADFRC_redback_110RND_30mm_MP","ADFRC_redback_110RND_30mm_AP","ADFRC_110RND_30mm_AB"};
 		magazineReloadTime=1;
 		aiDispersioncoefX = 4;
 		aiDispersioncoefY = 6;
