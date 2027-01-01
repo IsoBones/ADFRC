@@ -13,7 +13,7 @@ params [["_vehicle", objNull, [objNull]]];
 
 if (!hasInterface) exitWith {};
 
-private _off = "#(rgb,8,8,3)color(0.01,0.012,0.014,1)";
+private _off = "#(rgb,8,8,3)color(0,0,0,1)";
 private _screens = ["screen_map", "screen_status", "screen_cluster"];
 
 (missionNamespace getVariable ["adfrc_hawkei_screens", [-1, objNull]]) params ["_handle", "_last"];
