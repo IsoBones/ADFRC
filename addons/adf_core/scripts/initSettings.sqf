@@ -55,3 +55,41 @@
     [0, 1800, 300, 0],
     true
 ] call CBA_fnc_addSetting;
+
+// ===== Towing (ADF_Towable) =====
+
+[
+    "ADFRC_tow_jackknifePop",
+    "CHECKBOX",
+    ["Jackknife unhitches", "Reversing into a full jackknife pops the trailer off the hitch."],
+    "ADF Re-Cut",
+    true,
+    true
+] call CBA_fnc_addSetting;
+
+[
+    "ADFRC_tow_damageWhileTowed",
+    "CHECKBOX",
+    ["Trailer damage while towed", "Off: trailers are invulnerable while hitched."],
+    "ADF Re-Cut",
+    false,
+    true
+] call CBA_fnc_addSetting;
+
+[
+    "ADFRC_tow_maxSpeed",
+    "SLIDER",
+    ["Towing speed limit (km/h)", "0 = no limit. Above 0, a trailer tows no faster than this, or its own limit if that's lower."],
+    "ADF Re-Cut",
+    [0, 150, 0, 0],
+    true
+] call CBA_fnc_addSetting;
+
+[
+    "ADFRC_tow_hitchRange",
+    "SLIDER",
+    ["Hitch range (m)", "How close a trailer's coupler must be to the tug's hitch point to hitch."],
+    "ADF Re-Cut",
+    [0.5, 5, 1, 1],
+    true
+] call CBA_fnc_addSetting;
