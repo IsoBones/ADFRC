@@ -1,0 +1,15 @@
+Towing sounds: real recordings, cut, layered and re-pitched for ADF Re-Cut. All CC0 1.0 (public domain).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+air_brake, air_dump, air_fill   "Slips air release v1" by mcpable              https://freesound.org/people/mcpable/sounds/131934/
+air_fill                        "Pressure Hiss" by unfa                        https://freesound.org/people/unfa/sounds/211096/
+fifth_lock                      "door metal big heavy close..." by kyles       https://freesound.org/s/406197/
+fifth_lock, hook_on             "LightClunk1" by BMacZero                      https://freesound.org/people/BMacZero/sounds/94129/
+hook_off, tie_down              "LightClunk2" by BMacZero                      https://freesound.org/people/BMacZero/sounds/94130/
+hook_on, hook_off               "metal chain" by sethlind                      https://freesound.org/people/sethlind/sounds/332838/
+hook_off                        "Metallic latch release" by Crinkem            https://freesound.org/people/Crinkem/sounds/481789/
+fifth_release                   "Metallic clunk" by michael_grinnell           https://freesound.org/people/michael_grinnell/sounds/512475/
+fifth_release, tie_release      "100 CC0 metal and wood SFX" by rubberduck     https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+ratchet, tie_down               "ratchet socket wrench tool" by AlaskaRobotics https://freesound.org/people/AlaskaRobotics/sounds/551497/
+deck_ground                     "Deep metal clang" by BlenderDiplom            https://freesound.org/people/BlenderDiplom/sounds/201094/
+hydraulic                       "hydraulics" by nuckan                         https://freesound.org/people/nuckan/sounds/212941/
