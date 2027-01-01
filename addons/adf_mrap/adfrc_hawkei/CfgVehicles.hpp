@@ -168,9 +168,9 @@ class CfgVehicles {
 			"\adf_mrap\adfrc_hawkei\data\textures\exterior\hawkeihull2_co.paa",
 			"\adf_mrap\adfrc_hawkei\data\textures\exterior\hawkeihull3_co.paa",
 			"\adf_mrap\adfrc_hawkei\data\textures\exterior\hawkeicanvas_co.paa",
-			"#(rgb,8,8,3)color(0.01,0.012,0.014,1)",
-			"#(rgb,8,8,3)color(0.01,0.012,0.014,1)",
-			"#(rgb,8,8,3)color(0.01,0.012,0.014,1)"
+			"#(rgb,8,8,3)color(0,0,0,1)",
+			"#(rgb,8,8,3)color(0,0,0,1)",
+			"#(rgb,8,8,3)color(0,0,0,1)"
 		};
 
 		cargoAction[] = {
@@ -384,7 +384,7 @@ class CfgVehicles {
 				springStrength                      = 284000;
 				sprungMass                          = 2345;
 				steering                            = 1;
-				width                               = 0.2;
+				width                               = 0.35;
 
 				frictionVsSlipGraph[]               = { { 0, 1 }, { 0.5, 1 }, { 1, 1 } };
 				suspTravelDirection[]               = { 0, -1, 0 };
